@@ -40,7 +40,7 @@ Les deux tâches relèvent de l'**apprentissage supervisé** : chaque mot du cor
 
 | Ensemble | Part | Tokens | Rôle |
 |---|---|---|---|
-| Entraînement | 80 % | ≈ 920 000 | ajuster les paramètres du modèle |
+| Entraînement | 80 % | 943 815 | ajuster les paramètres du modèle |
 | Développement | 10 % | 118 931 | choisir le meilleur modèle (arrêt anticipé) |
 | Test | 10 % | 121 214 | mesurer la performance finale, une seule fois |
 
