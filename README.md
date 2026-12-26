@@ -1,0 +1,113 @@
+# Robustesse de la lemmatisation et de l'étiquetage de l'ancien français face aux erreurs d'OCR
+
+Projet du cours de traitement automatique des langues (TAL)
+Master Humanités numériques – Ingénierie des données, CESR, Université de Tours
+Auteurs : Kossi Zangbe, Kokou Dokanou – Enseignant : Carlos-Emiliano González-Gallardo – Janvier 2027
+
+## Le projet en bref
+
+Les lemmatiseurs neuronaux de l'ancien français atteignent environ 97,5 % d'exactitude, mais ils sont évalués sur des textes corrigés à la main. Ce projet mesure ce que deviennent ces scores quand le texte contient des **erreurs d'OCR**.
+
+- **Modèle étudié** : Pie (PaPie 0.6.1), réentraîné avec la configuration de Camps et al. (2021) sur le corpus [OF3C](https://github.com/chartes/of3c), avec une nouvelle répartition 80 / 10 / 10.
+- **Erreurs simulées** à 4 taux d'erreur par caractère (CER de 1 ; 2,5 ; 5 et 10 %), de deux façons :
+  - **méthode A** : bruit uniforme (chaque lettre abîmée au hasard) ;
+  - **méthode C** : erreurs dont la répartition est mesurée sur deux vrais OCR (Gallica et Tesseract) d'éditions d'ancien français.
+- **Méthodes de comparaison** : un dictionnaire (lemme) et un CRF (POS).
+
+## Principaux résultats
+
+| | Texte propre | CER 10 %, bruit uniforme (A) | CER 10 %, erreurs mesurées (C) |
+|---|---|---|---|
+| Lemme – Pie | 97,54 | 79,82 | 85,52 |
+| Lemme – dictionnaire | 90,00 | 66,02 | 65,95 |
+| POS – Pie | 97,43 | 85,12 | 86,23 |
+| POS – CRF | 96,50 | 84,83 | 85,49 |
+
+Exactitude en % sur le corpus de test (121 214 tokens). La nature des erreurs compte pour la lemmatisation, beaucoup moins pour l'étiquetage.
+
+## Contenu du dépôt
+
+```
+scripts/        programmes Python et shell (voir ci-dessous)
+fro-v1-data/    fichier de répartition (fro-v1.memory.csv) et configurations de Pie (.json)
+ocr/            tables des erreurs mesurées sur les OCR (confusions-*.csv)
+resultats/      scores obtenus (sorties de pie eval, dictionnaire, CRF, synthèses)
+figures/        graphiques de l'article (.pdf et .png)
+logs/           journaux d'entraînement de Pie sur Kaggle
+```
+
+Ne sont **pas** inclus : le corpus OF3C (à cloner depuis son dépôt), les fichiers de données découpés, les modèles entraînés (trop lourds) et les images d'OCR.
+
+### Les scripts, dans l'ordre d'utilisation
+
+| Étape | Script | Rôle |
+|---|---|---|
+| Méthode A | `bruit_uniforme.py` | Ajoute un bruit uniforme au fichier de test |
+| Méthode C | `extraire_texte_ocr.py` | Extrait le texte brut d'un OCR de Gallica |
+| | `reconstruire_vers.py` | Reconstitue les vers à partir des tokens du corpus |
+| | `aligner_vers.py` | Aligne les vers du corpus avec les lignes de l'OCR |
+| | `compter_erreurs.py` | Compte les erreurs par distance d'édition |
+| | `bruit_ocr_reel.py` | Applique le profil d'erreurs mesuré au fichier de test |
+| Contrôle | `mesurer_cer.py` | Vérifie le CER réellement obtenu |
+| Évaluation | `evaluer_bruit.sh` | Évalue les modèles Pie sur les fichiers abîmés |
+| | `synthese_resultats.py` | Rassemble les scores dans un tableau |
+| | `analyser_erreurs.py` | Analyse des erreurs mot par mot |
+| Comparaison | `dictionnaire_lemmes.py` | Lemmatiseur par dictionnaire |
+| | `crf_pos.py` | Étiqueteur CRF |
+| Figures | `tracer_figures.py` | Graphiques des résultats |
+| | `courbe_apprentissage.py` | Courbe d'apprentissage à partir des journaux |
+
+## Reproduire l'expérience
+
+### 1. Installation
+
+```bash
+git clone https://github.com/kossi-ctrl/robustesse-ocr-ancien-francais.git
+cd robustesse-ocr-ancien-francais
+git clone https://github.com/chartes/of3c.git
+
+uv venv --python 3.10 .venv
+source .venv/bin/activate
+uv pip install pie-extended==0.1.6 sklearn-crfsuite matplotlib
+```
+
+### 2. Répartition des données
+
+Avec Protogenie 0.0.7, dans un environnement séparé (il fixe une ancienne version de `click`), à partir de la configuration de l'équipe dans `of3c/tooling/` :
+
+```bash
+protogenie build of3c/tooling/config-lemma-pos.xml -o output-fro-v1 -t .8 -d .1 -e .1
+```
+
+Le fichier `fro-v1-data/fro-v1.memory.csv` enregistre le tirage, ce qui permet de retrouver exactement les mêmes ensembles.
+
+### 3. Entraînement de Pie
+
+Les modèles ont été entraînés sur Kaggle (GPU NVIDIA T4) : environ 6 h pour le lemme et 2 h pour le POS.
+
+```bash
+pie train fro-v1-data/fro-v1-lemma.json
+pie train fro-v1-data/fro-v1-pos.json
+```
+
+Les chemins des fichiers `.json` pointent vers `/kaggle/working/` : adaptez-les à votre machine.
+
+### 4. Erreurs, évaluation et figures
+
+```bash
+python scripts/bruit_uniforme.py
+python scripts/bruit_ocr_reel.py
+python scripts/mesurer_cer.py
+bash scripts/evaluer_bruit.sh
+python scripts/synthese_resultats.py
+python scripts/dictionnaire_lemmes.py
+python scripts/crf_pos.py
+python scripts/tracer_figures.py
+python scripts/courbe_apprentissage.py
+```
+
+## Références principales
+
+- Camps J.-B., Clérice T., Duval F., Ing L., Kanaoka N., Pinche A. (2021). *Corpus and Models for Lemmatisation and POS-tagging of Old French*. [halshs-03353125](https://shs.hal.science/halshs-03353125)
+- Manjavacas E., Kádár Á., Kestemont M. (2019). *Improving Lemmatization of Non-Standard Languages with Joint Learning*. NAACL 2019.
+- Blouin B., Favre B., Auguste J. (2022). *Simulation d'erreurs d'OCR dans les systèmes de TAL pour le traitement de données anachroniques*. Atelier TAL-HN, TALN 2022.
