@@ -1,0 +1,35 @@
+Tâche : lemma
+Mots intacts : 86677 -> exactitude 97.10 %
+Mots abîmés  : 34537 -> exactitude 56.46 %
+
+'a' restés 'a'   : 1844 -> exactitude 94.58 %
+'a' devenus 'à'  : 204 -> exactitude 87.25 %
+
+Erreurs les plus fréquentes sur les mots abîmés : bonne réponse -> prédiction
+  il         -> i2         : 319
+  si         -> sivre      : 244
+  il         -> 2          : 117
+  le         -> ja         : 109
+  le         -> a3         : 108
+  le         -> je         : 91
+  le         -> il         : 90
+  le         -> 2          : 89
+  il         -> je         : 84
+  le         -> avoir      : 82
+
+Mots les plus souvent abîmés : mot d'origine (nombre) -> exactitude | exemples
+  il       (1419) ->  65.05 % | ïl, ii, l
+  li       (1259) ->  53.46 % | lï, Lï, i
+  si       ( 691) ->  51.66 % | sï, Sï, s
+  la       ( 643) ->   8.71 % | ia, a, là
+  qui      ( 607) ->  87.97 % | quï, Quï, qu
+  et       ( 527) ->  55.22 % | Ët, ét, etï
+  l'       ( 311) ->  12.86 % | ', i', E'
+  le       ( 310) ->  10.32 % | e, ie, he
+  de       ( 303) ->  21.12 % | e, dé, deï
+  a        ( 267) ->  73.78 % | À, à, aï
+  fait     ( 238) ->  79.41 % | faït, ait, fàit
+  cil      ( 235) ->  47.23 % | cïl, Cïl, cii
+  les      ( 231) ->  11.69 % | ies, es, Ies
+  i        ( 227) ->  81.94 % | ï, î, a
+  bien     ( 218) ->  93.12 % | bïen, Bïen, bîen

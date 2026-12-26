@@ -1,0 +1,8 @@
+token	lemma	POS	morph	treated
+Et	et	CONcoo	MORPH=empty	Et
+bien	bien1	ADVgen	DEGRE=p	bien
+sachiez	savoir	VERcjg	MODE=imp|PERS.=2|NOMB.=p	sachiez
+qu'	que4	CONsub	MORPH=empty	qu
+en	en1	PRE	MORPH=empty	en
+l'	le	DETdef	NOMB.=s|GENRE=f|CAS=r	l
+eglisse	eglise	NOMcom	NOMB.=s|GENRE=f|CAS=r	eglisse

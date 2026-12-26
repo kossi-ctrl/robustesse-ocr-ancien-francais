@@ -1,0 +1,35 @@
+Tâche : POS
+Mots intacts : 86677 -> exactitude 96.38 %
+Mots abîmés  : 34537 -> exactitude 60.77 %
+
+'a' restés 'a'   : 1844 -> exactitude 93.28 %
+'a' devenus 'à'  : 204 -> exactitude 89.22 %
+
+Erreurs les plus fréquentes sur les mots abîmés : bonne réponse -> prédiction
+  PROper     -> ADVgen     : 849
+  ADVgen     -> VERcjg     : 566
+  PROper     -> NOMcom     : 433
+  NOMcom     -> VERppe     : 423
+  PROper     -> VERcjg     : 352
+  ADVgen     -> VERppe     : 334
+  VERcjg     -> VERppe     : 329
+  ADVgen     -> NOMcom     : 318
+  PROrel     -> ADVgen     : 307
+  DETdef     -> ADVgen     : 285
+
+Mots les plus souvent abîmés : mot d'origine (nombre) -> exactitude | exemples
+  il       (1419) ->  15.01 % | ïl, ii, l
+  li       (1259) ->  55.44 % | lï, Lï, i
+  si       ( 691) ->  15.92 % | sï, Sï, s
+  la       ( 643) ->  10.11 % | ia, a, là
+  qui      ( 607) ->  15.98 % | quï, Quï, qu
+  et       ( 527) ->  35.48 % | Ët, ét, etï
+  l'       ( 311) ->   9.97 % | ', i', E'
+  le       ( 310) ->  20.97 % | e, ie, he
+  de       ( 303) ->  23.10 % | e, dé, deï
+  a        ( 267) ->  78.65 % | À, à, aï
+  fait     ( 238) ->  89.08 % | faït, ait, fàit
+  cil      ( 235) ->  51.91 % | cïl, Cïl, cii
+  les      ( 231) ->   5.19 % | ies, es, Ies
+  i        ( 227) ->   1.76 % | ï, î, a
+  bien     ( 218) ->  77.98 % | bïen, Bïen, bîen

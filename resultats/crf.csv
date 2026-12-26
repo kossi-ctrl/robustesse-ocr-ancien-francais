@@ -1,0 +1,10 @@
+fichier,tous,connus,inconnus,nb_inconnus
+test,96.5,96.82,83.28,2883
+test-reel-cer01,95.46,96.47,75.82,5927
+test-reel-cer025,93.87,95.87,72.63,10475
+test-reel-cer05,91.14,94.98,69.17,18011
+test-reel-cer10,85.49,92.82,64.24,31104
+test-uniforme-cer01,95.33,96.34,75.67,5914
+test-uniforme-cer025,93.55,95.54,72.16,10293
+test-uniforme-cer05,90.56,94.15,68.46,16937
+test-uniforme-cer10,84.83,91.31,63.86,28608

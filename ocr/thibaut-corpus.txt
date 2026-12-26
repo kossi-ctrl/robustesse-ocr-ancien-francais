@@ -1,0 +1,958 @@
+ThibChamp_01_01_001	Por conforter ma pesance
+ThibChamp_01_01_002	Faz un son.
+ThibChamp_01_01_003	Bons ert, se il m'en avance,
+ThibChamp_01_01_004	Car Jason,
+ThibChamp_01_01_005	Cil qui conquist la toison,
+ThibChamp_01_01_006	N'ot pas si grief penitance.
+ThibChamp_01_01_007	É! é! é!
+ThibChamp_01_01_008	Je meïsmes a moi tence,
+ThibChamp_01_01_009	Car reson,
+ThibChamp_01_01_010	Me dit que je faz enfance,
+ThibChamp_01_01_011	Quant prison.
+ThibChamp_01_01_012	Tieng ou ne vaut raençon;
+ThibChamp_01_01_013	Si ai mestier d’alejance.
+ThibChamp_01_01_014	E! é! é!
+ThibChamp_01_03_015	Ma dame a tel conoissance
+ThibChamp_01_03_016	Et tel renon
+ThibChamp_01_03_017	Que g’i ai mis ma fiance
+ThibChamp_01_03_018	Jusqu'en son.
+ThibChamp_01_03_019	Meus aim que d'autre amor don
+ThibChamp_01_03_020	Un regart, quant le me lance.
+ThibChamp_01_03_021	E! é! é!
+ThibChamp_01_04_022	Melz aim de li l’acointance
+ThibChamp_01_04_023	Et le douz non
+ThibChamp_01_04_024	Que le roïlaume de France.
+ThibChamp_01_04_025	Mort Mahon!
+ThibChamp_01_04_026	Qui d’amer qiert acheson
+ThibChamp_01_04_027	Por esmai ne pour dotance!
+ThibChamp_01_04_028	E! é! é!
+ThibChamp_01_05_029	Bien ai en moi remenbrance
+ThibChamp_01_05_030	A conpaignon;
+ThibChamp_01_05_031	Touz jorz remir sa senblance
+ThibChamp_01_05_032	Et sa façon.
+ThibChamp_01_05_033	Aiez, Amors, guerredon!
+ThibChamp_01_05_034	Ne sosfrez ma mescheance!
+ThibChamp_01_05_035	E! é! é!
+ThibChamp_01_05_036	Dame, j'ai entencion,
+ThibChamp_01_05_037	Que vos avroiz conoïssance.
+ThibChamp_01_05_038	E! é! é!
+ThibChamp_02_01_001	De touz maus n’est nus plesanz
+ThibChamp_02_01_002	Fors seulement cil d’amer,
+ThibChamp_02_01_003	Mès cil est douz et poignanz
+ThibChamp_02_01_004	Et deliteus a penser
+ThibChamp_02_01_005	Et tant set biau conforter,
+ThibChamp_02_01_006	Et de granz biens i a tanz
+ThibChamp_02_01_007	Que nus ne s’en doit oster.
+ThibChamp_02_02_008	Fins amis obedianz,
+ThibChamp_02_02_009	Vueil a ma dame encliner.
+ThibChamp_02_02_010	Je ne puis estre dolanz,
+ThibChamp_02_02_011	Quant je oi de li parler;
+ThibChamp_02_02_012	Tant me plest a remenbrer,
+ThibChamp_02_02_013	Que de touz maus m'est garanz
+ThibChamp_02_02_014	Sa biauté a recorder.
+ThibChamp_02_03_015	Amors, quant vous m'avez mis
+ThibChamp_02_03_016	Lïé en vostre prison,
+ThibChamp_02_03_017	Melz ameroie estre ocis
+ThibChamp_02_03_018	Que g’eüsse raençon.
+ThibChamp_02_03_019	Tels maus est bien sanz reson
+ThibChamp_02_03_020	Qui me plest, quant me fet pis,
+ThibChamp_02_03_021	Ne ja n’en qier garison.
+ThibChamp_02_04_022	Quanque il vous est a vis,
+ThibChamp_02_04_023	Dame, me senble reson;
+ThibChamp_02_04_024	Si m'a vostre amor sorpris
+ThibChamp_02_04_025	Et vostre plesant façon,
+ThibChamp_02_04_026	Et biautez a tel foison
+ThibChamp_02_04_027	Qui resplent en vostre vis
+ThibChamp_02_04_028	Et dès les piez jusqu’en son.
+ThibChamp_02_05_029	Se de vos peüsse avoir,
+ThibChamp_02_05_030	Dame, un pou plus biau senblant,
+ThibChamp_02_05_031	Je ne savroie voloir
+ThibChamp_02_05_032	Querre Dieu merci si grant,
+ThibChamp_02_05_033	Que de joie avroie tant
+ThibChamp_02_05_034	Que tuit autre honme, pour voir,
+ThibChamp_02_05_035	Seroient vers moi dolent.
+ThibChamp_02_06_036	Dame, ou touz mes biens atent,
+ThibChamp_02_06_037	Sachiez, quant vous puis veoir,
+ThibChamp_02_06_038	Nus n’a si joieus torment.
+ThibChamp_03_01_001	Je ne voi mès nului qui gieut ne chant
+ThibChamp_03_01_002	Ne volentiers face feste ne joie,
+ThibChamp_03_01_003	Et pour ce ai je demoré longuement
+ThibChamp_03_01_004	Que n’ai chanté ensi com je soloie,
+ThibChamp_03_01_005	Ne je n’en ai eü conmandement;
+ThibChamp_03_01_006	Et pour ice, se je di folement
+ThibChamp_03_01_007	En ma chançon de ce que je voudroie,
+ThibChamp_03_01_008	Ne m'en doit on reprendre malement.
+ThibChamp_03_02_009	Grant pechié fet qui fin ami reprent,
+ThibChamp_03_02_010	N'il n'aime pas qui pour diz se chastoie;
+ThibChamp_03_02_011	Et la coustume est tels de fin amant:
+ThibChamp_03_02_012	Plus pense a li, et il plus se desroie.
+ThibChamp_03_02_013	Qui en amor a tot cuer et talent,
+ThibChamp_03_02_014	Il doit sousfrir bien et mal merciant,
+ThibChamp_03_02_015	Et qui ensi nel fet, il se foloie,
+ThibChamp_03_02_016	Ne ja n’avra grant joie en son vivant.
+ThibChamp_03_03_017	Se m'’aït Deus, onques ne vi nului
+ThibChamp_03_03_018	Tres bien amer qui s’en poïst retraire,
+ThibChamp_03_03_019	Et cil est fous et fel et plains d’ennui
+ThibChamp_03_03_020	Qui autrement veut mener son affaire.
+ThibChamp_03_03_021	Ha! s’avïez esté la ou je fui,
+ThibChamp_03_03_022	Douce dame, s’ainz riens d’amors conui,
+ThibChamp_03_03_023	Vostre fins cuers, qui si pert debonaire,
+ThibChamp_03_03_024	Avroit merci, s’onques riens l’ot d'autrui.
+ThibChamp_03_04_025	Quant plus m'enchauce amors, et mains la fui;
+ThibChamp_03_04_026	Cist maus est bien a touz autres contraire,
+ThibChamp_03_04_027	Car qui aime, ainz Deus ne fist celui
+ThibChamp_03_04_028	N'estuit souvent de ses maus joie faire.
+ThibChamp_03_04_029	De vos amer onques ne me recrui
+ThibChamp_03_04_030	Puis cele heure, dame, que vostres fui,
+ThibChamp_03_04_031	Que mes fins cuers vous fist tant a moi plaire,
+ThibChamp_03_04_032	Dont mau gré soi de ce que je l’en crui.
+ThibChamp_03_05_033	Si sui pensis que ne sai que je qier
+ThibChamp_03_05_034	Fors que merci, dame, s’il vous agree;
+ThibChamp_03_05_035	Que bien savez ja n’iert en reprouvier
+ThibChamp_03_05_036	D'orgueilleus cuer bone chançon chantee.
+ThibChamp_03_05_037	Mès par pitié se doit on essaucier,
+ThibChamp_03_05_038	Ne ja orguels ne s’i doit herbegier
+ThibChamp_03_05_039	La ou il a d’amors tel renonmee,
+ThibChamp_03_05_040	Ainz doit le sien bien faire et avancier.
+ThibChamp_03_06_041	Chançon, di li que tot ce n’a mestier;
+ThibChamp_03_06_042	Que, s’ele avoit cent foiz ma mort juree,
+ThibChamp_03_06_043	Si m'estuet il remaindre en son dangier.
+ThibChamp_04_01_001	Fueille ne flor ne vaut riens en chantant
+ThibChamp_04_01_002	Que por defaut, sanz plus, de rimoier
+ThibChamp_04_01_003	Et pour fere solaz vilaine gent
+ThibChamp_04_01_004	Qui mauvès moz font souvent aboier.
+ThibChamp_04_01_005	Je ne chant pas por aus esbanoier,
+ThibChamp_04_01_006	Mès por mon cuer fere un pou plus joiant,
+ThibChamp_04_01_007	Q'uns malades en guerist bien souvent
+ThibChamp_04_01_008	Par un confort, quant il ne puet mengier.
+ThibChamp_04_01_010	Qui voit venir son anemi corant
+ThibChamp_04_01_011	Pour trere a lui granz saetes d’acier
+ThibChamp_04_01_012	Bien se devroit destorner en fuiant
+ThibChamp_04_01_013	Et garantir, s’il pouoit, de l’archier;
+ThibChamp_04_01_014	Mais, quant Amors vient plus a moi lancier,
+ThibChamp_04_01_015	Et mains la fui, c’est merveille trop grant,
+ThibChamp_04_01_016	Q’ausic reçoif son coup entre la gent
+ThibChamp_04_01_017	Com se g’iere touz seus en un vergier.
+ThibChamp_04_01_019	Je sai de voir que ma dame aime cent
+ThibChamp_04_01_020	Et plus assez: c’est pour moi corrocier.
+ThibChamp_04_01_021	Mais je l’aim plus que nule riens vivant,
+ThibChamp_04_01_022	Si me doint Deus son gent cors enbracier!
+ThibChamp_04_01_023	Ce est la riens que plus avroie chier,
+ThibChamp_04_01_024	Et, se j'en sui parjurs a escïent,
+ThibChamp_04_01_025	On me devroit traïner tout avant
+ThibChamp_04_01_026	Et puis pendre plus haut que un clochier.
+ThibChamp_04_01_027	Se je li di: « Dame, je vous aim tant »,
+ThibChamp_04_01_028	Ele dira je la vueil engingnier,
+ThibChamp_04_01_029	Ne je n’ai pas ne sens ne hardement
+ThibChamp_04_01_030	Qu’encontre li m’osasse desresnier.
+ThibChamp_04_01_031	Cuers me faudroit, qui me devroit aidier,
+ThibChamp_04_01_032	Ne parole d'autrui n’i vaut noïent.
+ThibChamp_04_01_033	Que ferai je? Conseilliez moi, amant!
+ThibChamp_04_01_034	Li quels vaut melz, ou parler ou lessier?
+ThibChamp_04_05_035	Je ne di pas que nus aint folement,
+ThibChamp_04_05_036	Que li plus fous en fet melz a prisier,
+ThibChamp_04_05_037	Mès granz eürs i a mestier souvent
+ThibChamp_04_05_038	Plus que n’a sens ne reson de pledier.
+ThibChamp_04_05_039	De bien amer ne puet nus enseignier
+ThibChamp_04_05_040	Fors que li cuers, qui done le talent.
+ThibChamp_04_05_041	Qui plus aime de fin cuer loiaument,
+ThibChamp_04_05_042	Cil en set plus et mains s’en set aïdier.
+ThibChamp_04_05_043	VI Dame, merci! Vueilliez cuidier itant
+ThibChamp_04_05_044	Que je vous aim; riens plus ne vous demant.
+ThibChamp_04_05_045	Vez le forfet dont je vous vueil proier!
+ThibChamp_05_01_001	Li rosignous chante tant
+ThibChamp_05_01_002	Que morz chiet de l’arbre jus;
+ThibChamp_05_01_003	Si bele mort ne vit nus,
+ThibChamp_05_01_004	Tant douce ne si plesant.
+ThibChamp_05_01_005	Autresi muir en chantant a hauz criz,
+ThibChamp_05_01_006	Que je ne puis de ma dame estre oïz,
+ThibChamp_05_01_007	N’ele de moi pitié avoir ne daigne.
+ThibChamp_05_02_008	Chascuns dit q’il aime tant
+ThibChamp_05_02_009	C'onques si fort n’ama nus.
+ThibChamp_05_02_010	Ce fet les amanz confus
+ThibChamp_05_02_011	Que trop mentent li truant;
+ThibChamp_05_02_012	Mès dame doit conoistre a leur faus diz
+ThibChamp_05_02_013	Que de toz biens s’est leur faus cuers partiz,
+ThibChamp_05_02_014	N'il n’est pas droiz que pitiez leur en praingne.
+ThibChamp_05_02_016	Onques fierté n’ot si grant
+ThibChamp_05_02_017	Vers Pompee Julius
+ThibChamp_05_02_018	Que ma dame n’en ait plus
+ThibChamp_05_02_019	Vers moi, qui muir desirrant.
+ThibChamp_05_02_020	Devant li est touz jorz mes esperiz
+ThibChamp_05_02_021	Et nuit et jor li crie mil merciz,
+ThibChamp_05_02_022	Besant ses piez, que de moi li souviengne.
+ThibChamp_05_02_023	J'en trerai Dieu à garant
+ThibChamp_05_02_024	Et touz les sainz de lasus
+ThibChamp_05_02_025	Que, se nus puet amer plus,
+ThibChamp_05_02_026	Que je n’aie amendement
+ThibChamp_05_02_027	Ne ja de vous ne soie mès oïz,
+ThibChamp_05_02_028	Ainz me tolez voz debonaires diz
+ThibChamp_05_02_029	Et me chaciez com beste de montaingne.
+ThibChamp_05_05_030	Je ne cuit pas que serpent
+ThibChamp_05_05_031	N’autre beste poigne plus
+ThibChamp_05_05_032	Que fet Amors au desus;
+ThibChamp_05_05_033	Trop par sont si coup pesant.
+ThibChamp_05_05_034	Plus tret souvent que Turs ne Arrabiz,
+ThibChamp_05_05_035	N'onques oncor Salemons ne Daviz
+ThibChamp_05_05_036	Ne s’i tindrent ne q’uns fous d’Alemaigne.
+ThibChamp_05_05_038	N'est merveille se je sui esbahiz,
+ThibChamp_05_05_039	Que li conforz me vient si a enviz
+ThibChamp_05_05_040	Que je dout mout que touz biens ne sousfraigne.
+ThibChamp_05_05_042	Dame, de vous ne puis estre partiz,
+ThibChamp_05_05_043	Si vous en jur les grez et les merciz
+ThibChamp_05_05_044	Que je atent c’oncor de vous me viengne.
+ThibChamp_05_05_046	Maïnz durs assauz m'avra Amors bastiz.
+ThibChamp_05_05_047	Chançon, va tost et non pas a enviz
+ThibChamp_05_05_048	Et salue nostre gent de Champaigne!
+ThibChamp_06_01_001	De bone amor vient seance et bonté,
+ThibChamp_06_01_002	Et amors vient de ces deus autresi.
+ThibChamp_06_01_003	Tuit troi sunt un, qui bien i a pensé;
+ThibChamp_06_01_004	Ja a nul jor ne seront departi.
+ThibChamp_06_01_005	Par un conseil ont ensenble establi
+ThibChamp_06_01_006	Li coreor, qui sont avant alé:
+ThibChamp_06_01_007	De mon cuer ont fet leur chemin ferré;
+ThibChamp_06_01_008	Tant l'ont usé, ja n'en seront parti.
+ThibChamp_06_02_009	Li coreor sunt la nuit en clarté
+ThibChamp_06_02_010	Et le jor sont por la gent oscurci:
+ThibChamp_06_02_011	Li douz regart plesant et savoré,
+ThibChamp_06_02_012	La granz biautez et li bien que g'i vi;
+ThibChamp_06_02_013	N'est merveille se je m'en esbahi.
+ThibChamp_06_02_014	De li a Deus le siecle enluminé,
+ThibChamp_06_02_015	Car qui avroit le plus biau jor d'esté,
+ThibChamp_06_02_016	Lez li seroit oscurs a plain midi.
+ThibChamp_06_03_017	En amor a paor et hardement:
+ThibChamp_06_03_018	Li dui sont troi et du tierz sont li dui,
+ThibChamp_06_03_019	Et grant valeur est a eus apendant,
+ThibChamp_06_03_020	Ou tout li bien ont retret et refui.
+ThibChamp_06_03_021	Por c'est Amors li hospitaus d'autrui
+ThibChamp_06_03_022	Que nus n'i faut selonc son avenant.
+ThibChamp_06_03_023	G'i ai failli, dame, qui valez tant,
+ThibChamp_06_03_024	A vostre ostel, si ne sai ou je sui.
+ThibChamp_06_04_025	Or n'i a plus fors qu'a li me conmant,
+ThibChamp_06_04_026	Car touz biens fez ai lessié pour cestui:
+ThibChamp_06_04_027	Ma bele joie ou ma mort i atent,
+ThibChamp_06_04_028	Ne sai le quel, dès que devant li fui.
+ThibChamp_06_04_029	Ne me firent lors si oeil point d'ennui,
+ThibChamp_06_04_030	Ainz me vindrent ferir si doucement
+ThibChamp_06_04_031	Par mi le cuer d'un amoreus talent;
+ThibChamp_06_04_032	Oncore i est li cous que j'en reçui.
+ThibChamp_06_05_033	Li cous fu granz, il ne fet qu'enpoirier,
+ThibChamp_06_05_034	Ne nus mires ne m'en porroit saner,
+ThibChamp_06_05_035	Se cele non qui le dart fist lancier.
+ThibChamp_06_05_036	Se de sa main i daignoit adeser,
+ThibChamp_06_05_037	Bien en porroit le coup mortel oster
+ThibChamp_06_05_038	A tout le fust, dont j'ai grant desirrier;
+ThibChamp_06_05_039	Mès la pointe du fer n'en puet sachier,
+ThibChamp_06_05_040	Qu'ele bruisa dedenz au cop doner.
+ThibChamp_06_06_041	Dame, vers vous n'ai autre messagier
+ThibChamp_06_06_042	Par cui vous os mon corage envoier
+ThibChamp_06_06_043	Fors ma chançon, se la volez chanter.
+ThibChamp_21_01_001	Tout autresi con l'ente fet venir
+ThibChamp_21_01_002	Li arrousers de l'eve qui chiet jus,
+ThibChamp_21_01_003	Fet bone amor nestre e croistre et florir
+ThibChamp_21_01_004	Li remenbrers par coustume et par us.
+ThibChamp_21_01_005	D'amors loial n'iert ja nus au desus,
+ThibChamp_21_01_006	Ainz li couvient au desouz maintenir.
+ThibChamp_21_01_007	Por c'est ma douce dolor
+ThibChamp_21_01_008	Plaine de si grant poor,
+ThibChamp_21_01_009	Dame, si faz grant vigor
+ThibChamp_21_01_010	De chanter, quant de cuer plor.
+ThibChamp_21_02_011	Pleüst a Dieu, pour ma dolor garir,
+ThibChamp_21_02_012	Qu'el fust Tisbé, car je sui Piramus;
+ThibChamp_21_02_013	Mès je voi bien ce ne puet avenir:
+ThibChamp_21_02_014	Ensi morrai que ja n'en avrai plus.
+ThibChamp_21_02_015	Ahi, bele! con sui pour vous confus!
+ThibChamp_21_02_016	Que d'un qarrel me venistes ferir,
+ThibChamp_21_02_017	Espris d'ardant feu d'amor,
+ThibChamp_21_02_018	Quant vos vi le premier jor.
+ThibChamp_21_02_019	Li ars ne fu pas d'aubor,
+ThibChamp_21_02_020	Qui si trest par grant douçor.
+ThibChamp_21_03_021	Dame, se je servisse Dieu autant
+ThibChamp_21_03_022	Et priasse de verai cuer entier
+ThibChamp_21_03_023	Con je faz vous, je sai certainement
+ThibChamp_21_03_024	Qu'en Paradis n'eüst autel loier;
+ThibChamp_21_03_025	Mès je ne puis ne servir ne prïer
+ThibChamp_21_03_026	Nului fors vous, a qui mes cuers s'atent,
+ThibChamp_21_03_027	Si ne puis apercevoir
+ThibChamp_21_03_028	Que ja joie en doie avoir,
+ThibChamp_21_03_029	Et si ne vos puis vooir
+ThibChamp_21_03_030	Fors d'euz clos et de cuer noir.
+ThibChamp_21_04_031	La prophete dit voir, qui pas ne ment,
+ThibChamp_21_04_032	Que en la fin faudront li droiturier,
+ThibChamp_21_04_033	Et la fins est venue voirement,
+ThibChamp_21_04_034	Que cruautez vaint merci et prïer,
+ThibChamp_21_04_035	Ne servises n'i puet avoir mestier,
+ThibChamp_21_04_036	Ne bone amor n'atendre longuement,
+ThibChamp_21_04_037	Ainz a plus orgueus pouoir
+ThibChamp_21_04_038	Et beubanz que douz vouloir,
+ThibChamp_21_04_039	N'encontre Amor n'a savoir
+ThibChamp_21_04_040	Q'atendue sanz espoir.
+ThibChamp_21_05_041	Aygles, sanz vos ne puis merci trouver.
+ThibChamp_21_05_042	Bien sai et voi qu'a touz biens ai failli,
+ThibChamp_21_05_043	Se vous ensi me volez eschiver,
+ThibChamp_21_05_044	Que vous de moi n'aiez quelque merci.
+ThibChamp_21_05_045	Ja n'avrez mès nul si loial ami
+ThibChamp_21_05_046	Ne ne porroiz a nul jor recovrer.
+ThibChamp_21_05_047	Et je me morrai chetis,
+ThibChamp_21_05_048	Ma vie sera mès pis
+ThibChamp_21_05_049	Loing de vostre biau cler vis,
+ThibChamp_21_05_050	Ou nest la rose et li lis.
+ThibChamp_21_06_051	Aygle, j'ai touz jorz apris
+ThibChamp_21_06_052	A estre loiaus amis,
+ThibChamp_21_06_053	Si me vaudroit melz un ris
+ThibChamp_21_06_054	De vous qu'autre paradis.
+ThibChamp_23_01_001	Chançon ferai, que talenz m'en est pris,
+ThibChamp_23_01_002	De la meilleur qui soit en tout le mont.
+ThibChamp_23_01_003	De la meilleur? Je cuit que j'ai mespris.
+ThibChamp_23_01_004	S'ele fust teus, se Deus joie me dont,
+ThibChamp_23_01_005	De moi li fust aucune pitié prise,
+ThibChamp_23_01_006	Qui sui touz siens et sui a sa devise.
+ThibChamp_23_01_007	Pitiez de cuer, Deus! que ne s'est assise
+ThibChamp_23_01_008	En sa biauté? Dame, qui merci proi,
+ThibChamp_23_01_009	Je sent les maus d'amer por vos.
+ThibChamp_23_01_010	Sentez les vos por moi?
+ThibChamp_23_02_011	Douce dame, sanz amor fui jadis,
+ThibChamp_23_02_012	Quant je choisi vostre gente façon;
+ThibChamp_23_02_013	Et quant je vi vostre tres biau cler vis,
+ThibChamp_23_02_014	Si me raprist mes cuers autre reson:
+ThibChamp_23_02_015	De vos amer me semont et justise,
+ThibChamp_23_02_016	A vos en est a vostre conmandise.
+ThibChamp_23_02_017	Li cors remaint, qui sent felon juïse,
+ThibChamp_23_02_018	Se n'en avez merci de vostre gré.
+ThibChamp_23_02_019	Li douz mal dont j'atent joie
+ThibChamp_23_02_020	M'ont si grevé
+ThibChamp_23_02_021	Morz sui, s'ele m'i delaie.
+ThibChamp_23_03_022	Mult a Amors grant force et grant pouoir,
+ThibChamp_23_03_023	Qui sanz reson fet choisir a son gré.
+ThibChamp_23_03_024	Sanz reson? Deus! je ne di pas savoir,
+ThibChamp_23_03_025	Car a mes euz en set mes cuers bon gré,
+ThibChamp_23_03_026	Qui choisirent si tres bele senblance,
+ThibChamp_23_03_027	Dont jamès jor ne ferai desevrance,
+ThibChamp_23_03_028	Ainz sousfrirai por li grief penitance,
+ThibChamp_23_03_029	Tant que pitiez et merciz l'en prendra.
+ThibChamp_23_03_030	Diré vos qui mon cuer enblé m'a?
+ThibChamp_23_03_031	Li douz ris et li bel oeil qu'ele a.
+ThibChamp_23_04_032	Douce dame, s'il vos plesoit un soir,
+ThibChamp_23_04_033	M'avrïez vos plus de joie doné
+ThibChamp_23_04_034	C'onques Tristans, qui en fist son pouoir,
+ThibChamp_23_04_035	N'en pout avoir nul jor de son aé;
+ThibChamp_23_04_036	La moie joie est tornee a pesance.
+ThibChamp_23_04_037	Hé, cors sanz cuer! de vos fet grant venjance
+ThibChamp_23_04_038	Cele qui m'a navré sanz defiance,
+ThibChamp_23_04_039	Et ne por quant je ne la lerai ja.
+ThibChamp_23_04_040	L'en doit bien bele dame amer
+ThibChamp_23_04_041	Et s'amor garder, qui l'a.
+ThibChamp_23_05_042	Dame, por vos vueil aler foloiant,
+ThibChamp_23_05_043	Que je en aim mes maus et ma dolor,
+ThibChamp_23_05_044	Qu'après les maus la grant joie en atent
+ThibChamp_23_05_045	Que je avrai, se Deu plest, a brief jor.
+ThibChamp_23_05_046	Amors, merci! ne soiez oublïee!
+ThibChamp_23_05_047	S'or me failliez, c'iert traïson doublee,
+ThibChamp_23_05_048	Que mes granz maus por vos si fort m'agree.
+ThibChamp_23_05_049	Ne me metez longuement en oubli!
+ThibChamp_23_05_050	Se la bele n'a de moi merci,
+ThibChamp_23_05_051	Je ne vivrai mie longuement ensi.
+ThibChamp_23_06_052	La grant biautez qui m'esprent et agree,
+ThibChamp_23_06_053	Qui seur toutes est la plus desirree,
+ThibChamp_23_06_054	M'a si lacié mon cuer en sa prison.
+ThibChamp_23_06_055	Deus! je ne pens s'a li non.
+ThibChamp_23_06_056	A moi que ne pense ele donc?
+ThibChamp_30_01_001	Savez por quoi Amors a non amors,
+ThibChamp_30_01_002	Qui ne grieve fors les siens soulement?
+ThibChamp_30_01_003	Qui le savra s'en die son talant,
+ThibChamp_30_01_004	Car je nel sai, se Deus me doint secors!
+ThibChamp_30_01_005	Amors semble deable qui maistrie:
+ThibChamp_30_01_006	Plus engigne celui qu'en li se fie;
+ThibChamp_30_01_007	Et poise m'en, se j'aie ja merci,
+ThibChamp_30_01_008	Plus que por moi cent mile tanz por li,
+ThibChamp_30_01_009	Quant on la puet rester de felonnie.
+ThibChamp_30_02_010	Je sui touz siens et s'en sent les dolors,
+ThibChamp_30_02_011	Et me poise de son mal durement,
+ThibChamp_30_02_012	Et en son bien cuit mon avancement,
+ThibChamp_30_02_013	Car de seignors vient granz biens a plusors;
+ThibChamp_30_02_014	Et cil sert bien son seignor qui chastie,
+ThibChamp_30_02_015	A cui poise, quant il fait vilenie.
+ThibChamp_30_02_016	Mais Amors n'a cure de nul chasti,
+ThibChamp_30_02_017	Car ele a tant et veü et oï
+ThibChamp_30_02_018	Que ne li chaut de rien que on li die.
+ThibChamp_30_03_019	Amors m'a fait tantes foiz corrocier
+ThibChamp_30_03_020	Qu'en mon corrouz n'a mès point de pooir,
+ThibChamp_30_03_021	Ainz sui plus siens, quant plus me desespoir.
+ThibChamp_30_03_022	Ausi con cil qui delez le foier
+ThibChamp_30_03_023	Gist malades et ne se puet desfendre
+ThibChamp_30_03_024	Et menace la gent par mi a fendre,
+ThibChamp_30_03_025	Ausi di je ce por moi desenfler.
+ThibChamp_30_03_026	Il fait grant bien, quant on en ot parler;
+ThibChamp_30_03_027	Mieuz en puet on l'assaut d'Amors atendre.
+ThibChamp_30_04_028	Se je m'en duil, ne fait a merveillier,
+ThibChamp_30_04_029	Que Deus la fist pour gent faire doloir.
+ThibChamp_30_04_030	La ou Amors la m'amena veoir
+ThibChamp_30_04_031	Oi je adès un tres douz atochier
+ThibChamp_30_04_032	Qu'ele me fist de sa blanche main tendre,
+ThibChamp_30_04_033	Quant par la main me prist au salu rendre.
+ThibChamp_30_04_034	Mieuz aim la main dont me volt adeser
+ThibChamp_30_04_035	Que l'autre cors ou ce me fait penser,
+ThibChamp_30_04_036	Car dou confort set Amors as siens rendre.
+ThibChamp_30_05_037	Qui set amer, il savroit bien haïr,
+ThibChamp_30_05_038	Se il voloit, plus que nus autres hom,
+ThibChamp_30_05_039	Mais n'est pour ce loiautez ne raison,
+ThibChamp_30_05_040	Qui bien aime, qu'il en doie partir;
+ThibChamp_30_05_041	Ainz doit chascuns amer sa renonmee.
+ThibChamp_30_05_042	Et se Amors estoit bien apensee,
+ThibChamp_30_05_043	Ele donroit a fin ami loial
+ThibChamp_30_05_044	Joie et secors pour sosfrir trop grant mal;
+ThibChamp_30_05_045	Ensi seroit servie et honoree.
+ThibChamp_30_06_046	Dame, merci! La mains enbausemee
+ThibChamp_30_06_047	Que nuit et jor bais cent foiz d'un estal
+ThibChamp_30_06_048	Me fait parler de vos si a cheval
+ThibChamp_30_06_049	Qu'il m'est a vis que merci ai trouvee.
+ThibChamp_31_01_001	Les douces dolors
+ThibChamp_31_01_002	Et li mal plesant
+ThibChamp_31_01_003	Qui viennent d'amors
+ThibChamp_31_01_004	Sont douz et cuisant,
+ThibChamp_31_01_005	Et qui fet fol hardement
+ThibChamp_31_01_006	A paines avra secors.
+ThibChamp_31_01_007	G'en fis un dont la poors
+ThibChamp_31_01_008	Me tient el cors que g'en sent.
+ThibChamp_31_02_009	Bien est grant folors
+ThibChamp_31_02_010	D'amer loiaument.
+ThibChamp_31_02_011	Qui porroit aillors
+ThibChamp_31_02_012	Changier son talent!
+ThibChamp_31_02_013	Hé, Deus! g'en ai apris tant
+ThibChamp_31_02_014	Q'ançois seroit une tors
+ThibChamp_31_02_015	Portee a terre de flors
+ThibChamp_31_02_016	Qu'on m'en veïst recreant.
+ThibChamp_31_03_017	Lonc respit m'ont mort
+ThibChamp_31_03_018	Et grant desirrier
+ThibChamp_31_03_019	Et ce qu'a son tort
+ThibChamp_31_03_020	Me veut corrocier.
+ThibChamp_31_03_021	Mains en fera a prisier,
+ThibChamp_31_03_022	Se je n'ai de li confort,
+ThibChamp_31_03_023	Qu'el mont n'a chose si fort
+ThibChamp_31_03_024	Por li ne me fust legier.
+ThibChamp_31_03_025	Je chant et deport
+ThibChamp_31_03_026	Pour moi solacier
+ThibChamp_31_03_027	Et voi en ma sort
+ThibChamp_31_03_028	Ennui et dangier,
+ThibChamp_31_03_029	Si porrai bien perillier
+ThibChamp_31_03_030	Quant ne puis venir a port,
+ThibChamp_31_03_031	Ne je n'ai aillors resort
+ThibChamp_31_03_032	Sanz ma lejance brisier.
+ThibChamp_31_05_033	Dame, j'ai tout mis
+ThibChamp_31_05_034	— Et cuer et penser —
+ThibChamp_31_05_035	En vous et assis
+ThibChamp_31_05_036	Sanz ja remuër.
+ThibChamp_31_05_037	Se je voloie aconter
+ThibChamp_31_05_038	Vostre biauté, vostre pris,
+ThibChamp_31_05_039	J'avroie trop anemis;
+ThibChamp_31_05_040	Por ce ne m'en os parler.
+ThibChamp_31_06_041	Dame, je n'i puis durer,
+ThibChamp_31_06_042	Car tout adès m'ira pis,
+ThibChamp_31_06_043	Tant que vous dïez: « Amis,
+ThibChamp_31_06_044	Je vous vueil m'amor donner ».
+ThibChamp_34_01_001	Ausi conme unicorne sui
+ThibChamp_34_01_002	Qui s'esbahist en regardant,
+ThibChamp_34_01_003	Quant la pucele va mirant.
+ThibChamp_34_01_004	Tant est liee de son ennui,
+ThibChamp_34_01_005	Pasmee chiet en son giron;
+ThibChamp_34_01_006	Lors l'ocit on en traïson.
+ThibChamp_34_01_007	Et moi ont mort d'autel senblant
+ThibChamp_34_01_008	Amors et ma dame, por voir:
+ThibChamp_34_01_009	Mon cuer ont, n'en puis point ravoir.
+ThibChamp_34_02_010	Dame, quant je devant vous fui
+ThibChamp_34_02_011	Et je vous vi premierement,
+ThibChamp_34_02_012	Mes cuers aloit si tressaillant
+ThibChamp_34_02_013	Qu'il vous remest, quant je m'en mui.
+ThibChamp_34_02_014	Lors fu menez sanz raençon
+ThibChamp_34_02_015	En la douce chartre en prison
+ThibChamp_34_02_016	Dont li piler sont de talent
+ThibChamp_34_02_017	Et li huis sont de biau veoir
+ThibChamp_34_02_018	Et li anel de bon espoir.
+ThibChamp_34_03_019	De la chartre a la clef Amors
+ThibChamp_34_03_020	Et si i a mis trois portiers:
+ThibChamp_34_03_021	Biau Senblant a non li premiers,
+ThibChamp_34_03_022	Et Biautez cele en fet seignors;
+ThibChamp_34_03_023	Dangier a mis a l'uis devant,
+ThibChamp_34_03_024	Un ort, felon, vilain, puant,
+ThibChamp_34_03_025	Qui mult est maus et pautoniers.
+ThibChamp_34_03_026	Cil troi sont et viste et hardi:
+ThibChamp_34_03_027	Mult ont tost un honme saisi.
+ThibChamp_34_04_028	Qui porroit sousfrir les tristors
+ThibChamp_34_04_029	Et les assauz de ces huissiers?
+ThibChamp_34_04_030	Onques Rollanz ne Oliviers
+ThibChamp_34_04_031	Ne vainquirent si granz estors;
+ThibChamp_34_04_032	Il vainquirent en conbatant,
+ThibChamp_34_04_033	Mès ceus vaint on humiliant.
+ThibChamp_34_04_034	Sousfrirs en est gonfanoniers;
+ThibChamp_34_04_035	En cest estor dont je vous di
+ThibChamp_34_04_036	N'a nul secors fors de merci.
+ThibChamp_34_05_037	Dame, je ne dout mès riens plus
+ThibChamp_34_05_038	Que tant que faille a vous amer.
+ThibChamp_34_05_039	Tant ai apris a endurer
+ThibChamp_34_05_040	Que je sui vostres tout par us;
+ThibChamp_34_05_041	Et se il vous en pesoit bien,
+ThibChamp_34_05_042	Ne m'en puis je partir pour rien
+ThibChamp_34_05_043	Que je n'aie le remenbrer
+ThibChamp_34_05_044	Et que mes cuers ne soit adès
+ThibChamp_34_05_045	En la prison et de moi près.
+ThibChamp_34_06_046	Dame, quant je ne sai guiler,
+ThibChamp_34_06_047	Merciz seroit de seson mès
+ThibChamp_34_06_048	De soustenir si greveus fès.
+ThibChamp_38_01_001	Une chose, Baudoyn, vos demant:
+ThibChamp_38_01_002	S'il avenoit a fin, leal ami,
+ThibChamp_38_01_003	Qui sa dame a amee longuement
+ThibChamp_38_01_004	Et proiee tant qu'ele en a merci
+ThibChamp_38_01_005	Et li mande que parler veingne a li
+ThibChamp_38_01_006	Tout por sa volenté faire,
+ThibChamp_38_01_007	Que fera il tot avant por li plaire,
+ThibChamp_38_01_008	Quant li dira: « Beaus amis, bien veingniez »?
+ThibChamp_38_01_009	Baisera il ou sa bouche ou ses piez?
+ThibChamp_38_02_010	— Sire, je lo que il premierement
+ThibChamp_38_02_011	En la bouche la baist, car je vos di
+ThibChamp_38_02_012	Que de baisier la boche au cuer descent
+ThibChamp_38_02_013	Une douçours dont sunt tuit acompli
+ThibChamp_38_02_014	Li grant desir par qu'il s'entrainment si;
+ThibChamp_38_02_015	Et joie qui cuer esclaire
+ThibChamp_38_02_016	Ne puet celer lëaus amis ne taire,
+ThibChamp_38_02_017	Ainz li semble qu'il soit toz alegiez,
+ThibChamp_38_02_018	Quant de la boche a sa dame est baisiez.
+ThibChamp_38_03_019	— Baudoyn, voir! je n'en mentirai ja:
+ThibChamp_38_03_020	Qui sa dame vuet tout avant baisier
+ThibChamp_38_03_021	En la bouche, de cuer onques n'ama;
+ThibChamp_38_03_022	Qu'ainsi baise on la fille a un bergier.
+ThibChamp_38_03_023	J'aing mieuz baisier ses piez et mercïer
+ThibChamp_38_03_024	Que faire si grant outrage.
+ThibChamp_38_03_025	L'en doit cuidier que sa dame soit sage,
+ThibChamp_38_03_026	Et sens done que granz humilitez
+ThibChamp_38_03_027	Doit bien valoir a estre mieuz amez.
+ThibChamp_38_04_028	— Sire, j'ai bien oï dire pieç'a
+ThibChamp_38_04_029	Qu'umilitez fait l'amant avancier,
+ThibChamp_38_04_030	Et puis qu'Amors par humilité l'a
+ThibChamp_38_04_031	Tant avancié que rende le loier,
+ThibChamp_38_04_032	Qu'il ait cele que tant ainme et tient chier,
+ThibChamp_38_04_033	Je di qu'il feroit folage
+ThibChamp_38_04_034	S'en la bouche ne li feïst honmage,
+ThibChamp_38_04_035	Car j'oï dire, et vos bien le savez:
+ThibChamp_38_04_036	Qui bouche lait por piez, c'est nicetez.
+ThibChamp_38_05_037	— Baudoyn, voir! ice ne di je pas
+ThibChamp_38_05_038	Qu'en sa bouche laist por ses piez avoir,
+ThibChamp_38_05_039	Mais baisier vuil ses piez eneslepas
+ThibChamp_38_05_040	Et puis après sa bouche a mon voloir
+ThibChamp_38_05_041	Et son beau cors, c'on ne tient mie a noir,
+ThibChamp_38_05_042	Et ses beaus eulz et sa face
+ThibChamp_38_05_043	Et son chief blont, qui le fin or efface.
+ThibChamp_38_05_044	Mais vos estes bauz et desmesurez,
+ThibChamp_38_05_045	Si semble bien que pou d'amour savez.
+ThibChamp_38_06_046	— Sire, bien est et recreanz et las
+ThibChamp_38_06_047	Qui congié a de baisier et d'avoir
+ThibChamp_38_06_048	Le douz solaz dou cors lonc, graille et gras
+ThibChamp_38_06_049	Et met douçour de bouche en nonchaloir
+ThibChamp_38_06_050	Por piez baisier; ne fait mie savoir.
+ThibChamp_38_06_051	Ja Deus ne doint que il face
+ThibChamp_38_06_052	Jamès chose par quoi il ait sa grace,
+ThibChamp_38_06_053	Que mil tanz est li baisiers savorez
+ThibChamp_38_06_054	De la bouche que cil des piez assez!
+ThibChamp_38_07_055	— Baudoyn, cil qui tant chace
+ThibChamp_38_07_056	Que il ataint, bien se tient a eschace,
+ThibChamp_38_07_057	Quant a ses piez ne chiet toz enclinez;
+ThibChamp_38_07_058	Je di qu'il est deables forsennez.
+ThibChamp_38_08_059	— Sire, cil cui Amors lace
+ThibChamp_38_08_060	Ne puet muër, quant il a leu n'espace
+ThibChamp_38_08_061	Qu'asevir puist toutes ses volentez,
+ThibChamp_38_08_062	Tost n'ait les piez por la boche oblïez.
+ThibChamp_41_01_001	Sire, ne me celez mie
+ThibChamp_41_01_002	Li queus vous ert melz a gré:
+ThibChamp_41_01_003	S'il avient que vostre amie
+ThibChamp_41_01_004	Vous ait parlement mandé
+ThibChamp_41_01_005	Nu a nu lez son costé
+ThibChamp_41_01_006	Par nuit que n'en verroiz mie,
+ThibChamp_41_01_007	Ou de jorz vous best et rie
+ThibChamp_41_01_008	En un biau pré
+ThibChamp_41_01_009	Et enbrast, mès ne di mie
+ThibChamp_41_01_010	Q'il i ait de plus parlé.
+ThibChamp_41_02_011	— Guilleaume, c'est grant folie
+ThibChamp_41_02_012	Quant ensi avez chanté;
+ThibChamp_41_02_013	Li bergiers d'une abeïe
+ThibChamp_41_02_014	Eüst assez melz parlé.
+ThibChamp_41_02_015	Quant j'avrai lez mon costé
+ThibChamp_41_02_016	Mon cuer, ma dame, m'amie,
+ThibChamp_41_02_017	Que j'avrai toute ma vie
+ThibChamp_41_02_018	Desirré,
+ThibChamp_41_02_019	Lors vous quit la druërie
+ThibChamp_41_02_020	Et le parlement dou pré.
+ThibChamp_41_03_021	— Sire, je di qu'en s'enfance
+ThibChamp_41_03_022	Doit on aprendre d'amors;
+ThibChamp_41_03_023	Mès mult faites mal senblance
+ThibChamp_41_03_024	Que n'en sentez les dolors.
+ThibChamp_41_03_025	Pou prisiez esté ne flors,
+ThibChamp_41_03_026	Gent cors ne douce acointance,
+ThibChamp_41_03_027	Biaus regarz ne contenance
+ThibChamp_41_03_028	Ne colors.
+ThibChamp_41_03_029	En vous n'a point d'abstinence;
+ThibChamp_41_03_030	Ce deüst prendre uns priors.
+ThibChamp_41_04_031	— Guilleaume, qui ce conmence,
+ThibChamp_41_04_032	Bien le demaine folors,
+ThibChamp_41_04_033	Et mult a pou conoissance
+ThibChamp_41_04_034	Qui n'en va au lit le cors;
+ThibChamp_41_04_035	Que desouz biaus couvertors
+ThibChamp_41_04_036	Prent on tele seürtance
+ThibChamp_41_04_037	Dont on s'oste de doutance
+ThibChamp_41_04_038	Et de freors.
+ThibChamp_41_04_039	Tant com je soie en balance,
+ThibChamp_41_04_040	N'ert ja mes cuers sanz poors.
+ThibChamp_41_05_041	— Sire, pour riens ne voudroie
+ThibChamp_41_05_042	Que nus m'eüst a ce mis.
+ThibChamp_41_05_043	Quant celi qui j'ameroie
+ThibChamp_41_05_044	Et qui tout m'avroit conquis
+ThibChamp_41_05_045	Puis veoir en mi le vis
+ThibChamp_41_05_046	Et besier a si grant joie
+ThibChamp_41_05_047	Et enbracier toute voie
+ThibChamp_41_05_048	A mon devis,
+ThibChamp_41_05_049	Sachiez, se l'autre prenoie,
+ThibChamp_41_05_050	Ne seroie pas amis.
+ThibChamp_41_06_051	— Guilleaume, se Deus me voie,
+ThibChamp_41_06_052	Folie avez entrepris,
+ThibChamp_41_06_053	Que, se nue la tenoie,
+ThibChamp_41_06_054	N'en prendroie Paradis.
+ThibChamp_41_06_055	Ja por resgarder son vis
+ThibChamp_41_06_056	A paiez ne me tendroie,
+ThibChamp_41_06_057	S'autre chose n'en avoie.
+ThibChamp_41_06_058	J'ai melz pris,
+ThibChamp_41_06_059	Qu'au partir, s'el vos convoie,
+ThibChamp_41_06_060	N'en porteroiz c'un faus ris.
+ThibChamp_41_07_061	— Sire, Amors m'a si sorpris
+ThibChamp_41_07_062	Que siens sui, ou que je soie,
+ThibChamp_41_07_063	Et sor Gilon m'en metroie
+ThibChamp_41_07_064	A son devis,
+ThibChamp_41_07_065	Li quels va plus droite voie
+ThibChamp_41_07_066	Ne li quels maintient le pris.
+ThibChamp_41_08_067	— Guilleaume, fous et pensis
+ThibChamp_41_08_068	I remaindroiz toute voie;
+ThibChamp_41_08_069	Et cil qui ensi dosnoie
+ThibChamp_41_08_070	Est bien chaitis.
+ThibChamp_41_08_071	Bien vueil que Gilon en croie,
+ThibChamp_41_08_072	Mès sor Jehan m'en sui mis.
+ThibChamp_42_01_001	Rois Thiebaut, sire, en chantant responnez:
+ThibChamp_42_01_002	Joene dame tres bele et avenant
+ThibChamp_42_01_003	Seur toute riens de fin cuer amerez,
+ThibChamp_42_01_004	Mès n’en porrez avoir vostre talent,
+ThibChamp_42_01_005	S’a vostre col gesir ne la portez
+ThibChamp_42_01_006	Chiés un autre qui de li est amez,
+ThibChamp_42_01_007	Ou se celui ne li fetes venir
+ThibChamp_42_01_008	En vostre ostel pour avec li gesir.
+ThibChamp_42_02_009	Baudoïn, voir! mauvès gieu me partez!
+ThibChamp_42_02_010	Mès, por avoir ma dame, a son talent
+ThibChamp_42_02_011	La porterai, puis que il est ses grez,
+ThibChamp_42_02_012	Entre mes braz, besant et acolant.
+ThibChamp_42_02_013	Ja ne crerrai tels soit sa volentez,
+ThibChamp_42_02_014	Se me juroit cent foiz sainz Barnabez,
+ThibChamp_42_02_015	Après tel bien que me vueille traïr.
+ThibChamp_42_02_016	Fins amis doit ou ataindre ou morir.
+ThibChamp_42_02_018	— — Par Dieu, sire, trop avez meschoisi,
+ThibChamp_42_02_019	Quant vous de li voulez saisir celui
+ThibChamp_42_02_020	Qui ele tient pour son loial ami.
+ThibChamp_42_02_021	Ne la verrez jamès jour sanz ennui,
+ThibChamp_42_02_022	Puis que celui en avrïez saisi.
+ThibChamp_42_02_023	Trop a le cuer mauvès et endormi
+ThibChamp_42_02_024	Qui s’amie porte autrui a son col.
+ThibChamp_42_02_025	J'aim melz sousfrir qu’en m'en tenist por fol.
+ThibChamp_42_04_026	— Baudoïn, cil a bien d’amors menti
+ThibChamp_42_04_027	Qui sa dame veut lessier a nului.
+ThibChamp_42_04_028	S'en m'en devoit detrenchier tout par mi,
+ThibChamp_42_04_029	Ne la puis je guerpir, dès que siens sui.
+ThibChamp_42_04_030	Ainz me plest tant l’atente de merci
+ThibChamp_42_04_031	Que le vilain enuieus en oubli,
+ThibChamp_42_04_032	Que je mult haz, foi que je doi saint Pol;
+ThibChamp_42_04_033	Més tot le mont ne pris sanz li un chol.
+ThibChamp_42_05_034	— — Certes, sire, de cuer onques n’ama
+ThibChamp_42_05_035	Qui s’amie veut chiés autrui lessier:
+ThibChamp_42_05_036	Et qui de ce a droit jugier voudra,
+ThibChamp_42_05_037	Je doi servir ce qu’ele aime et tient chier,
+ThibChamp_42_05_038	Tout m'ennuit il ce que ele en fera.
+ThibChamp_42_05_039	Melz vueil sousfrir de ce qu’ele amera
+ThibChamp_42_05_040	Qu’en mon ostel en face son voloir
+ThibChamp_42_05_041	Qu'il fust saisiz et j'amasse en espoir.
+ThibChamp_42_05_042	VI — Baudoïn, voir! ja chiés moi n’entrera
+ThibChamp_42_05_043	Mes anemis por ma dame baillier,
+ThibChamp_42_05_044	Mès ma dame la ou il li plera
+ThibChamp_42_05_045	Vueil je porter et servir sanz dangier;
+ThibChamp_42_05_046	Ne ja por riens mes cuers n’en retrera.
+ThibChamp_42_05_047	S’ele me dit: « Biaus amis, je vois la »,
+ThibChamp_42_05_048	C’est faintise, je nel cuit pas de voir;
+ThibChamp_42_05_049	Qu'’ele le dit por moi fere doloir.
+ThibChamp_47_01_001	Dame, merci! Une riens vos demant,
+ThibChamp_47_01_002	Dites m'en voir, se Deus vous beneïe:
+ThibChamp_47_01_003	Quant vous morrez et je — mès c’iert avant,
+ThibChamp_47_01_004	Car après vous ne vivroie je mie —,
+ThibChamp_47_01_005	Que devendra Amors, cele esbahie,
+ThibChamp_47_01_006	Que tant avez sens, valor, et j’aim tant
+ThibChamp_47_01_007	Que je croi bien qu'après nous ert faillie?
+ThibChamp_47_02_008	— Par Dieu, Thiebaut, selonc mon escïent
+ThibChamp_47_02_009	Amors n'iert ja pour nule mort perie,
+ThibChamp_47_02_010	Ne je ne sai se vous m'alez guilant,
+ThibChamp_47_02_011	Que trop megres n’estes oncore mie.
+ThibChamp_47_02_012	Quant nos morrons ( Deus nos dont bone vie! ),
+ThibChamp_47_02_013	Bien croi qu'Amors damage i avra grant,
+ThibChamp_47_02_014	Mès toz jorz ert valors d’amors conplie.
+ThibChamp_47_03_015	— Dame, certes ne devez pas cuidier,
+ThibChamp_47_03_016	Mès bien savoir que trop vous ai amee.
+ThibChamp_47_03_017	De la joie m'en aim melz et tieng chier
+ThibChamp_47_03_018	Et pour ce ai ma graisse recouvree
+ThibChamp_47_03_019	Qu'ainz Deus ne fist si tres bele riens nee
+ThibChamp_47_03_020	Com vos, mès ce me fet trop esmaier,
+ThibChamp_47_03_021	Quant nos morrons, qu'Amors sera finee.
+ThibChamp_47_04_022	— Thiebaut, tesiez! Nus ne doit conmencier
+ThibChamp_47_04_023	Reson qui soit de touz droiz desevree.
+ThibChamp_47_04_024	Vous le dites por moi amoloier
+ThibChamp_47_04_025	Encontre vous, que tant avez guilee.
+ThibChamp_47_04_026	Je ne di pas, certes, que je vos hee,
+ThibChamp_47_04_027	Mès, se d’Amors me couvenoit jugier,
+ThibChamp_47_04_028	Ele seroit servie et honoree.
+ThibChamp_47_05_029	— Dame, Deus doint que vos jugiez a droit
+ThibChamp_47_05_030	Et conoissiez les maus qui me font plaindre,
+ThibChamp_47_05_031	Que je sai bien, quels li jugemenz soit,
+ThibChamp_47_05_032	Se je i muir, Amors couvient a faindre,
+ThibChamp_47_05_033	Se vous, dame, ne la fetes remaindre
+ThibChamp_47_05_034	Dedenz son lieu arriers ou ele estoit;
+ThibChamp_47_05_035	Q’a vostre sens ne porroit nus ataindre.
+ThibChamp_47_06_036	— Thiebaut, s’Amors vous fet pour moi destraindre,
+ThibChamp_47_06_037	Ne vous griet pas, que, s’amer m'estouvoit,
+ThibChamp_47_06_038	J'ai bien un cuer qui ne se savroit faindre.
+ThibChamp_48_01_001	L'autre nuit en mon dormant
+ThibChamp_48_01_002	Fui en grant dotance
+ThibChamp_48_01_003	D'un gieu parti en chantant
+ThibChamp_48_01_004	Et en grant balance,
+ThibChamp_48_01_005	Quant Amors me vint devant,
+ThibChamp_48_01_006	Qui me dist: « Que vas querant?
+ThibChamp_48_01_007	Trop as corage mouvant;
+ThibChamp_48_01_008	Ce te muet d'enfance. »
+ThibChamp_48_02_009	Lors tressailli durement;
+ThibChamp_48_02_010	En grant esmaiance
+ThibChamp_48_02_011	Dis li: « Dame, se g’entent
+ThibChamp_48_02_012	À ma grant pesance,
+ThibChamp_48_02_013	C’est par vostre faus semblant,
+ThibChamp_48_02_014	Qui m'a mort si cruëlment.
+ThibChamp_48_02_015	Partir vueil de vostre gent
+ThibChamp_48_02_016	Par vostre esloignance.
+ThibChamp_48_03_017	— Cil n’avra ja son voloir
+ThibChamp_48_03_018	A longue duree
+ThibChamp_48_03_019	Qui por mal ne paine avoir
+ThibChamp_48_03_020	Change sa pensee;
+ThibChamp_48_03_021	Oncor t’en puès pou doloir.
+ThibChamp_48_03_022	Mult doit avoir le cuer noir
+ThibChamp_48_03_023	Qui por fere son pouoir
+ThibChamp_48_03_024	Pert sa desirree.
+ThibChamp_48_04_025	— Trop savez bien decevoir,
+ThibChamp_48_04_026	Nus n’i a duree.
+ThibChamp_48_04_027	Il n’est pas en son pooir,
+ThibChamp_48_04_028	Cil qui a vos bee.
+ThibChamp_48_04_029	Por ce m'estuet remanoir,
+ThibChamp_48_04_030	Ne truis en vos fors espoir;
+ThibChamp_48_04_031	Ne bonté ne puis avoir,
+ThibChamp_48_04_032	S'el n’est conparee.
+ThibChamp_48_05_033	N'aies si le cuer desvé,
+ThibChamp_48_05_034	Mès en moi te fie!
+ThibChamp_48_05_035	Qui est en ma poosté
+ThibChamp_48_05_036	Plus mauvès n’est mie,
+ThibChamp_48_05_037	Ainz a cent tanz plus bonté,
+ThibChamp_48_05_038	Plus valor, plus largeté.
+ThibChamp_48_05_039	Tost t’avrai guerredoné;
+ThibChamp_48_05_040	Met t'en ma baillie!
+ThibChamp_48_06_041	— Tant m'avez biau sarmoné
+ThibChamp_48_06_042	Que ne lerai mie
+ThibChamp_48_06_043	Que ne face vostre gré.
+ThibChamp_48_06_044	Mon cors et ma vie
+ThibChamp_48_06_045	Met en vostre volenté,
+ThibChamp_48_06_046	Mau gré ceus qui m'ont mellé
+ThibChamp_48_06_047	À vous, qui j'ai creanté
+ThibChamp_48_06_048	A estre en aïe.
+ThibChamp_48_07_049	Or vos pri merci, pour Dé;
+ThibChamp_48_07_050	Que cil qui tant a amé
+ThibChamp_48_07_051	A vous s’umelie. »
+ThibChamp_51_01_001	J'aloie l’autrier errant
+ThibChamp_51_01_002	Sanz conpaignon
+ThibChamp_51_01_003	Seur mon palefroi, pensant
+ThibChamp_51_01_004	À fere une chançon,
+ThibChamp_51_01_005	Quant j'oï, ne sai conment,
+ThibChamp_51_01_006	Lez un buisson
+ThibChamp_51_01_007	La voiz du plus bel enfant
+ThibChamp_51_01_008	C'onques veïst nus hon;
+ThibChamp_51_01_009	Et n’estoit pas enfes si
+ThibChamp_51_01_010	N'eüst quinze anz et demi,
+ThibChamp_51_01_011	N'onques nule riens ne vi
+ThibChamp_51_01_012	De si gente façon.
+ThibChamp_51_02_013	Vers li m'en vois maintenant,
+ThibChamp_51_02_014	Mis l’a reson:
+ThibChamp_51_02_015	« Bele, dites moi conment,
+ThibChamp_51_02_016	Pour Dieu, vous avez non! »
+ThibChamp_51_02_017	Et ele saut maintenant
+ThibChamp_51_02_018	A son baston:
+ThibChamp_51_02_019	« Se vous venez plus avant
+ThibChamp_51_02_020	Ja avroiz la tençon.
+ThibChamp_51_02_021	Sire, fuiez vous de ci!
+ThibChamp_51_02_022	N'ai cure de tel ami,
+ThibChamp_51_02_023	Que j'ai mult plus biau choisi,
+ThibChamp_51_02_024	Qu'en claime Robeçon. »
+ThibChamp_51_03_025	Quant je la vi esfreer
+ThibChamp_51_03_026	Si durement
+ThibChamp_51_03_027	Qu'el ne me daigne esgarder
+ThibChamp_51_03_028	Ne fere autre senblant,
+ThibChamp_51_03_029	Lors conmençai a penser
+ThibChamp_51_03_030	Confaitement
+ThibChamp_51_03_031	Ele me porroit amer
+ThibChamp_51_03_032	Et changier son talent.
+ThibChamp_51_03_033	À terre lez li m'assis.
+ThibChamp_51_03_034	Quant plus regart son cler vis,
+ThibChamp_51_03_035	Tant est plus mes cuers espris,
+ThibChamp_51_03_036	Qui double mon talent.
+ThibChamp_51_04_037	Lors li pris a demander
+ThibChamp_51_04_038	Mult belement
+ThibChamp_51_04_039	Que me daignast esgarder
+ThibChamp_51_04_040	Et fere autre senblant.
+ThibChamp_51_04_041	Ele conmence a plorer
+ThibChamp_51_04_042	Et dist itant:
+ThibChamp_51_04_043	« Je ne vos puis escouter;
+ThibChamp_51_04_044	Ne sai qu'alez querant. »
+ThibChamp_51_04_045	Vers li me trais, si li dis:
+ThibChamp_51_04_046	« Ma bele, pour Dieu merci! »
+ThibChamp_51_04_047	Ele rist, si respondi:
+ThibChamp_51_04_048	« Ne faites pour la gent! »
+ThibChamp_51_05_049	Devant moi lors la montai
+ThibChamp_51_05_050	De maintenant
+ThibChamp_51_05_051	Et trestout droit m'en alai
+ThibChamp_51_05_052	Vers un bois verdoiant.
+ThibChamp_51_05_053	Aval les prez regardai,
+ThibChamp_51_05_054	S’oï criant
+ThibChamp_51_05_055	Deus pastors par mi un blé,
+ThibChamp_51_05_056	Qui venoient huiant,
+ThibChamp_51_05_057	Et leverent un grant cri.
+ThibChamp_51_05_058	Assez fis plus que ne di:
+ThibChamp_51_05_059	Je la les, si m'en foi,
+ThibChamp_51_05_060	N'oi cure de tel gent.
+ThibChamp_55_01_001	Au tens plain de felonnie,
+ThibChamp_55_01_002	D'envie et de traïson,
+ThibChamp_55_01_003	De tort et de mesprison,
+ThibChamp_55_01_004	Sanz bien et sanz cortoisie,
+ThibChamp_55_01_005	Et que entre nos baron
+ThibChamp_55_01_006	Fesons tout le siecle empirier,
+ThibChamp_55_01_007	Que je voi esconmenïer
+ThibChamp_55_01_008	Ceus qui plus offrent reson,
+ThibChamp_55_01_009	Lors vueil dire une chançon.
+ThibChamp_55_02_010	Li roiaumes de Surie
+ThibChamp_55_02_011	Nos dit et crie a haut ton,
+ThibChamp_55_02_012	Se nos ne nos amendon,
+ThibChamp_55_02_013	Pour Dieu! que n'i alons mie:
+ThibChamp_55_02_014	N'i ferions se mal non.
+ThibChamp_55_02_015	Deus aime fin cuer droiturier,
+ThibChamp_55_02_016	De teus genz se veut il aïdier;
+ThibChamp_55_02_017	Cil essauceront son non
+ThibChamp_55_02_018	Et conquerront sa meson.
+ThibChamp_55_03_019	Oncor aim melz toute voie
+ThibChamp_55_03_020	Demorer el saint païs
+ThibChamp_55_03_021	Que aler povre, chetis
+ThibChamp_55_03_022	La ou ja solaz n’avroïie.
+ThibChamp_55_03_023	Phelipe, on doit Paradis
+ThibChamp_55_03_024	Conquerre par mesaise avoir,
+ThibChamp_55_03_025	Que vous n’i trouverez ja, voir,
+ThibChamp_55_03_026	Bon estre ne geu ne ris,
+ThibChamp_55_03_027	Que vous avïez apris.
+ThibChamp_55_04_028	Amors a coru en proie
+ThibChamp_55_04_029	Et si m'en maine tout pris
+ThibChamp_55_04_030	En l'ostel, ce m'est a vis,
+ThibChamp_55_04_031	Dont ja issir ne querroie,
+ThibChamp_55_04_032	S'il estoit a mon devis.
+ThibChamp_55_04_033	Dame, de qui Biautez fet hoir,
+ThibChamp_55_04_034	Je vous faz or bien a savoir:
+ThibChamp_55_04_035	Ja de prison n'istrai vis,
+ThibChamp_55_04_036	Ainz morrai loiaus amis.
+ThibChamp_55_05_037	Dame, moi couvient remaindre,
+ThibChamp_55_05_038	De vous ne me qier partir.
+ThibChamp_55_05_039	De vous amer et servir
+ThibChamp_55_05_040	Ne me soi onques jor faindre,
+ThibChamp_55_05_041	Si me vaut bien un morir
+ThibChamp_55_05_042	L'amors qui tant m'asaut souvent.
+ThibChamp_55_05_043	Adès vostre merci atent,
+ThibChamp_55_05_044	Que biens ne me puet venir,
+ThibChamp_55_05_045	Se n’est par vostre plesir.
+ThibChamp_55_06_046	Chançon, va moi dire Lorent
+ThibChamp_55_06_047	Qu'il se gart bien outreement
+ThibChamp_55_06_048	De grant folie envaïr,
+ThibChamp_55_06_049	Qu'en lui avroit faus mentir!
+ThibChamp_56_01_001	Deus est ensi conme li pellicanz
+ThibChamp_56_01_002	Qui fet son nif el plus haut arbre sus,
+ThibChamp_56_01_003	Et li mauvès oisiaus, qui vient de jus,
+ThibChamp_56_01_004	Ses oisellons ocit: tant est puanz;
+ThibChamp_56_01_005	Li peres vient destroiz et angoisseus,
+ThibChamp_56_01_006	Du bec s’ocit, de son sanc dolereus
+ThibChamp_56_01_007	Vivre refet tantost ses oisellons.
+ThibChamp_56_01_008	Deus fist autel, quant fu sa passions:
+ThibChamp_56_01_009	De son douz sanc racheta ses enfanz
+ThibChamp_56_01_010	Du Deable, qui trop estoit poissanz.
+ThibChamp_56_02_011	Li guerredons en est mauvès et lenz,
+ThibChamp_56_02_012	Que bien ne droit ne pitié n’a mès nus,
+ThibChamp_56_02_013	Ainz est orguels et baraz au desus,
+ThibChamp_56_02_014	Felonie, traïsons et bobanz.
+ThibChamp_56_02_015	Mult par est or nostre estaz perilleus;
+ThibChamp_56_02_016	Et se ne fust li essamples de ceus
+ThibChamp_56_02_017	Qui tant aiment et noises et tençons
+ThibChamp_56_02_018	— Ce est des clers qui ont lessié sarmons
+ThibChamp_56_02_019	Por guerroier et pour tuer les genz —,
+ThibChamp_56_02_020	Jamès en Dieu ne fust nus hons creanz.
+ThibChamp_56_03_021	Nostre chiés fet touz noz menbres doloir,
+ThibChamp_56_03_022	Por c’est bien droiz qu'a Dieu nos en plaingnons;
+ThibChamp_56_03_023	Et granz corpes ra mult seur les barons,
+ThibChamp_56_03_024	Qui il poise quant aucuns veut valoir;
+ThibChamp_56_03_025	Et entre gent en font mult a blasmer
+ThibChamp_56_03_026	Qui tant sevent et mentir et guiler;
+ThibChamp_56_03_027	Le mal en font deseur aus revenir;
+ThibChamp_56_03_028	Et qui mal qiert, maus ne li doit faillir.
+ThibChamp_56_03_029	Qui petit mal porchace a son pouoir,
+ThibChamp_56_03_030	Li granz ne doit en son cuer remanoir,
+ThibChamp_56_04_031	Bien devrions en l'estoire vooir
+ThibChamp_56_04_032	La bataille qui fu des deus dragons,
+ThibChamp_56_04_033	Si com l'en trueve el livre des Bretons,
+ThibChamp_56_04_034	Dont il couvint les chastiaus jus cheoir:
+ThibChamp_56_04_035	C’est cist siecles, qui il couvient verser,
+ThibChamp_56_04_036	Se Deus ne fet la bataille finer.
+ThibChamp_56_04_037	Le sens Mellin en couvint fors issir
+ThibChamp_56_04_038	Por deviner qu’estoit a avenir.
+ThibChamp_56_04_039	Mès Antecriz vient, ce poëz savoir,
+ThibChamp_56_04_040	As maçues qu’Anemis fet mouvoir.
+ThibChamp_56_06_041	Savez qui sont li vil oisel punais
+ThibChamp_56_06_042	Qui tuënt Dieu et ses enfançonèz?
+ThibChamp_56_06_043	Li papelart, dont li nons n’est pas nèz.
+ThibChamp_56_06_044	Ci sont bien ort et puant et mauvès:
+ThibChamp_56_06_045	Il ocïent toute la simple gent
+ThibChamp_56_06_046	Par leur faus moz, qui sont li Dieu enfant.
+ThibChamp_56_06_047	Papelart font le siecle chanceler;
+ThibChamp_56_06_048	Par saint Pere, mal les fet encontrer:
+ThibChamp_56_06_049	Il ont tolu joie et solaz et pès.
+ThibChamp_56_06_050	Cil porteront en Enfer le grant fès.
+ThibChamp_56_06_051	Or nos dont Deus lui servir et amer
+ThibChamp_56_06_052	Et la Dame, qu'on n’i doit oblïer,
+ThibChamp_56_06_053	Et nos vueille garder a touz jorz mès
+ThibChamp_56_06_054	Des maus oisiaus, qui ont venin es bès!
+ThibChamp_57_01_001	Du tres douz non a la Virge Marie
+ThibChamp_57_01_002	Vous espondrai cinq letres plainement.
+ThibChamp_57_01_003	La premiere est M, qui senefie
+ThibChamp_57_01_004	Que les ames en sont fors de torment;
+ThibChamp_57_01_005	Car par li vint ça jus entre sa gent
+ThibChamp_57_01_006	Et nos geta de la noire prison
+ThibChamp_57_01_007	Deus, qui pour nos en sousfri passion.
+ThibChamp_57_01_008	Iceste M est et sa mere et s’amie.
+ThibChamp_57_02_009	A vient après. Droiz est que je vous die
+ThibChamp_57_02_010	Qu'en l’abecé est tout premierement;
+ThibChamp_57_02_011	Et tout premiers, qui n'est plains de folie,
+ThibChamp_57_02_012	Doit on dire le salu doucement
+ThibChamp_57_02_013	A la Dame qui en son biau cors gent
+ThibChamp_57_02_014	Porta le Roi qui merci atendon.
+ThibChamp_57_02_015	Premiers fu A et premiers devint hom
+ThibChamp_57_02_016	Que nostre loi fust fete n’establie.
+ThibChamp_57_03_017	Puis vient R, ce n’est pas controuvaille,
+ThibChamp_57_03_018	Qu’erre savons que mult fet a prisier,
+ThibChamp_57_03_019	Et sel voions chascun jor tout sanz faille,
+ThibChamp_57_03_020	Quant li prestres le tient en son moustier;
+ThibChamp_57_03_021	C'est li cors Dieu, qui touz nos doit jugier,
+ThibChamp_57_03_022	Que la Dame dedenz son cors porta.
+ThibChamp_57_03_023	Or li prions, quant la mort nous vendra,
+ThibChamp_57_03_024	Que sa pitiez plus que droiz nous i vaille.

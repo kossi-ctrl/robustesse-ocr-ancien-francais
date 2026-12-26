@@ -1,0 +1,12 @@
+type,source,cible,nombre
+remplacement,e,é,3
+remplacement,l,i,2
+remplacement,e,E,1
+remplacement,l,I,1
+ajout,,l,1
+remplacement,ï,i,1
+remplacement,c,e,1
+remplacement,ï,î,1
+remplacement,é,è,1
+suppression,é,,1
+remplacement,j,i,1

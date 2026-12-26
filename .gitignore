@@ -1,0 +1,30 @@
+# Environnements Python
+.venv*/
+*venv*/
+__pycache__/
+
+# Dépôt OF3C (déjà sur https://github.com/chartes/of3c)
+of3c/
+
+# Modèles entraînés (trop lourds)
+models/*.tar
+
+# Données dérivées du corpus (on garde la répartition et les configurations)
+fro-v1-data/*
+!fro-v1-data/fro-v1.memory.csv
+!fro-v1-data/*.json
+
+# Fichiers OCR lourds (on garde les tables d'erreurs)
+ocr/*
+!ocr/confusions-*.csv
+
+# Fichiers temporaires de LaTeX
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

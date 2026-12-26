@@ -1,0 +1,204 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------- Langue et encodage ----------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+
+% ---------- Typographie d'article ----------
+\usepackage{mathptmx}          % police Times, comme dans les actes de conférence
+\usepackage{microtype}         % meilleure justification du texte
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=blue,citecolor=blue}
+
+% ---------- Bibliographie (natbib, comme le modèle du cours) ----------
+\usepackage[round]{natbib}
+
+% ---------- Repères de rédaction (en rouge dans le PDF) ----------
+\newcommand{\afaire}[1]{\textcolor{red}{[À FAIRE : #1]}}
+
+% ---------- Titre ----------
+\newcommand{\titrearticle}{Robustesse de la lemmatisation et de l'étiquetage
+morphosyntaxique de l'ancien français face aux erreurs d'OCR :\\
+bruit uniforme et erreurs mesurées}
+
+\begin{document}
+
+% ================= Page de garde (hors limite de 7 pages) =================
+\begin{titlepage}
+  \centering
+  \vspace*{3cm}
+  {\LARGE\bfseries \titrearticle\par}
+  \vspace{2cm}
+  {\Large Kossi ZANGBE\par}
+  \vspace{0.5cm}
+  Master Humanités numériques -- Ingénierie des données\\
+  Centre d'Études Supérieures de la Renaissance (CESR), Université de Tours
+  \vfill
+  Projet du cours de traitement automatique des langues\\
+  Enseignant : M. Carlos-Emiliano González-Gallardo\\[0.5cm]
+  Janvier 2027
+\end{titlepage}
+
+% ================= Sommaire (hors limite) =================
+\tableofcontents
+\newpage
+\setcounter{page}{1}
+
+% ================= En-tête de l'article =================
+\begin{center}
+  {\Large\bfseries \titrearticle\par}
+  \vspace{0.4cm}
+  {\large Kossi ZANGBE\par}
+  \vspace{0.1cm}
+  CESR, Université de Tours, 37000 Tours, France\\
+  \texttt{kossi.zangbe@etu.univ-tours.fr}
+\end{center}
+
+\vspace{0.3cm}
+\noindent\textbf{Résumé.}
+Une grande partie des textes en ancien français accessibles en ligne provient de la reconnaissance optique de caractères (OCR) d'éditions numérisées, alors que les lemmatiseurs neuronaux, qui atteignent environ 97,5~\% d'exactitude, sont évalués sur des textes corrigés à la main. Nous mesurons l'effet des erreurs d'OCR sur un modèle de lemmatisation et d'étiquetage morphosyntaxique (POS) de l'ancien français, réentraîné selon la configuration de \citet{camps2021}. Les erreurs sont simulées à quatre taux d'erreur par caractère (CER, de 1 à 10~\%), de deux façons : un bruit uniforme, et des erreurs dont la répartition est mesurée sur deux OCR réels. À 10~\% de CER, la lemmatisation perd 17,7 points avec le bruit uniforme, contre 12,0 avec les erreurs mesurées ; l'étiquetage perd 12,3 et 11,2 points. Les erreurs réelles, dominées par les diacritiques, frappent surtout des mots grammaticaux courts : le lemmatiseur, qui génère le lemme caractère par caractère, les absorbe en grande partie, alors que l'étiqueteur les classe presque toujours à tort.
+
+\vspace{0.15cm}
+\noindent\textbf{Mots-clés :} ancien français, lemmatisation, étiquetage morphosyntaxique, OCR, robustesse, réseaux de neurones.
+
+\vspace{0.3cm}
+\noindent\textbf{Abstract.}
+\emph{Robustness of Old French lemmatisation and POS tagging to OCR errors: uniform noise versus measured errors.}
+Much of the Old French text available online comes from the OCR of digitised editions, whereas neural lemmatisers, which reach about 97.5\% accuracy, are evaluated on manually corrected text. We measure the effect of OCR errors on an Old French lemmatisation and part-of-speech (POS) tagging model retrained with the configuration of \citet{camps2021}. Errors are simulated at four character error rates (CER, 1 to 10\%), either as uniform noise or following an error distribution measured on two real OCR outputs. At 10\% CER, lemmatisation loses 17.7 points with uniform noise but only 12.0 with measured errors, while POS tagging loses 12.3 and 11.2 points. Real errors, mostly diacritics, hit short function words: the character-level lemmatiser largely absorbs them, whereas the tagger misclassifies them.
+
+\vspace{0.15cm}
+\noindent\textbf{Keywords:} Old French, lemmatisation, POS tagging, OCR, robustness, neural networks.
+
+% ================= 1. Introduction =================
+\section{Introduction}
+
+\subsection{Contexte}
+Les textes en ancien français (XII\textsuperscript{e}--XIII\textsuperscript{e} siècles) sont de plus en plus accessibles sous forme numérique. Une grande partie provient de la numérisation d'éditions savantes des XIX\textsuperscript{e} et XX\textsuperscript{e} siècles, suivie d'une reconnaissance optique de caractères (OCR), comme sur Gallica, la bibliothèque numérique de la BnF. Pour exploiter ces textes à grande échelle (recherche par mot, textométrie, stylométrie), deux annotations sont indispensables : la \emph{lemmatisation}, qui rattache chaque mot à sa forme de dictionnaire, et l'\emph{étiquetage morphosyntaxique} (POS), qui indique sa catégorie grammaticale. L'ancien français rend ces tâches difficiles, car son orthographe n'est pas fixée : un même mot peut connaître plus de trente graphies \citep{camps2021}.
+
+\subsection{Motivation}
+Les lemmatiseurs neuronaux récents atteignent environ 97,5~\% d'exactitude sur l'ancien français \citep{camps2021}, mais ces scores sont mesurés sur des textes \emph{corrigés à la main}. Sur un texte issu de l'OCR, chaque erreur de lecture (\emph{eglise} lu \emph{cglise}) produit une forme que le modèle n'a jamais vue. Pour l'anglais, \citet{blouin2022} ont montré que ces erreurs dégradent fortement les systèmes de TAL, et que leur quantité compte davantage que leur nature. À notre connaissance, cet effet n'a jamais été mesuré pour la lemmatisation de l'ancien français, dont la forte variation graphique pourrait rendre les modèles plus tolérants, ou au contraire plus fragiles.
+
+\subsection{Objectifs}
+Nous cherchons à savoir dans quelle mesure les erreurs d'OCR dégradent la lemmatisation et l'étiquetage morphosyntaxique de l'ancien français, et si la nature de ces erreurs compte. Notre hypothèse est qu'à taux d'erreur égal, des erreurs réalistes, qui conservent souvent la lettre de base, gênent moins les modèles qu'un bruit uniforme.
+
+\paragraph{Contributions.}
+(1) Nous réentraînons le modèle neuronal de \citet{camps2021} sur une répartition des données connue et reproductible, et retrouvons ses scores à 0,12 point près. (2) Nous mesurons le profil d'erreurs de deux OCR sur des éditions d'ancien français et l'utilisons pour simuler des erreurs réalistes, que nous comparons à un bruit uniforme. (3) Nous comparons le modèle neuronal à des méthodes d'apprentissage automatique traditionnelles. (4) Une analyse des erreurs explique pourquoi la lemmatisation et l'étiquetage réagissent différemment.
+
+% ================= 2. État de l'art =================
+\section{État de l'art}
+
+\subsection{Prétraitement et chaînes de traitement pour l'ancien français}
+L'annotation de l'ancien français s'appuie sur des corpus de référence comme le \emph{Nouveau Corpus d'Amsterdam}, lemmatisé d'après le dictionnaire de Tobler-Lommatzsch, et sur le jeu d'étiquettes Cattex. L'École des chartes a constitué depuis 2015 un corpus d'environ 1,1 million de tokens annoté à la main en lemmes, POS et morphologie, aujourd'hui publié sous le nom d'OF3C \citep{camps2021}. Sa chaîne de traitement s'appuie sur Pyrrha pour la correction des annotations, sur Protogenie pour le nettoyage et la répartition des données, et sur Deucalion pour la diffusion des modèles. La principale difficulté reste la variation graphique, qui rend peu efficaces les approches fondées sur un lexique fixe de formes.
+
+\subsection{Apprentissage automatique et apprentissage profond pour la tâche}
+Les premiers outils, comme TreeTagger, combinent un lexique et des arbres de décision, et échouent sur les graphies absentes du lexique. Les champs aléatoires conditionnels (CRF) étiquettent la phrase entière à partir de caractéristiques choisies à la main (suffixes, contexte), mais restent liés aux formes observées. Les réseaux de neurones ont changé la donne en lisant les mots caractère par caractère : Pie \citep{manjavacas2019} génère le lemme lettre par lettre avec un décodeur à attention et apprend conjointement à prédire le contexte, ce qui améliore la lemmatisation des langues non standardisées. \citet{camps2021} l'appliquent à l'ancien français et obtiennent 97,66~\% d'exactitude pour le lemme et 97,55~\% pour le POS. Des modèles de langue de type BERT ont aussi été entraînés pour l'ancien français \citep{grobol2022}. \afaire{une phrase sur Schöffel et al. 2025, d'après ton état de l'art}
+
+Du côté de l'OCR, \citet{blouin2022} simulent des erreurs sur des textes anglais par suppression, ajout et remplacement de caractères, selon une répartition uniforme ou tirée du corpus ICDAR-17, pour des CER de 0 à 10~\%. Ils observent une forte baisse des performances et constatent que la répartition des erreurs compte moins que leur quantité. Ce résultat n'a pas été vérifié pour une langue historique très variable comme l'ancien français, ni pour la lemmatisation.
+
+% ================= 3. Méthode =================
+\section{Méthode}
+
+\subsection{Étapes de prétraitement}
+
+\paragraph{Corpus et répartition.}
+Nous utilisons le corpus OF3C\footnote{\url{https://github.com/chartes/of3c}} (environ 1,18 million de tokens). La répartition de \citet{camps2021} n'étant pas publiée, évaluer le modèle diffusé sur des phrases de ce corpus exposerait à une fuite de données. Nous avons donc réentraîné nos propres modèles sur une nouvelle répartition, produite avec Protogenie 0.0.7 et la configuration de nettoyage de l'équipe. Les phrases sont tirées au hasard : 80~\% pour l'entraînement (environ 920\,000 tokens), 10~\% pour le développement (118\,931 tokens) et 10~\% pour le test (121\,214 tokens). Le tirage est enregistré, ce qui rend la répartition reproductible.
+
+\paragraph{Mesure du taux d'erreur.}
+Le taux d'erreur par caractère est défini par :
+\begin{equation}
+  \mathrm{CER} = \frac{S + D + I}{N}
+  \label{eq:cer}
+\end{equation}
+où $S$, $D$ et $I$ sont les nombres de remplacements, de suppressions et d'ajouts nécessaires pour passer du texte de référence au texte bruité (distance de Levenshtein), et $N$ le nombre de caractères de la référence. Nous ne comptons que les lettres : la ponctuation et les espaces sont conservés, ce qui préserve la segmentation en mots et permet de comparer chaque mot à son annotation.
+
+\paragraph{Méthode A : bruit uniforme.}
+Comme \citet{blouin2022}, chaque lettre du test subit une erreur avec une probabilité égale au CER visé ; le type d'erreur est tiré au sort, et la lettre remplaçante ou ajoutée est tirée uniformément dans l'alphabet. Nous produisons quatre niveaux : 1 ; 2,5 ; 5 et 10~\% (graine aléatoire fixée).
+
+\paragraph{Méthode C : erreurs mesurées sur de vrais OCR.}
+Nous avons mesuré les erreurs de deux OCR sur des éditions dont le texte corrigé figure dans le corpus : les chansons de Conon de Béthune (OCR fourni par Gallica) et celles de Thibaut de Champagne (édition Wallensköld de 1925\footnote{\url{https://gallica.bnf.fr/ark:/12148/bpt6k53236}}, sans OCR sur Gallica, traitée avec Tesseract 5.5 et son modèle français). Les vers du corpus ont été reconstitués à partir des tokens puis alignés avec les lignes de l'OCR par similarité (1\,334 vers sur 1\,340), et les erreurs comptées selon l'équation~\eqref{eq:cer}. Le CER est faible sur ces éditions propres : 0,15~\% pour Gallica et 0,68~\% pour Tesseract (172 erreurs sur 32\,774 lettres). Le profil est très éloigné du bruit uniforme (figure~\ref{fig:profil}) : la majorité des erreurs portent sur des diacritiques (\emph{aim} lu \emph{aïm}, \emph{Lïé} lu \emph{Lié}), et Tesseract ajoute des accents du français moderne (\emph{a} lu \emph{à}). Pour appliquer ce profil, nous calculons le taux d'erreur de chaque lettre et la répartition de ses erreurs, puis multiplions tous les taux par un facteur choisi pour atteindre le CER visé.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.72\linewidth]{profil-erreurs.pdf}
+  \caption{Les erreurs les plus fréquentes parmi les 172 erreurs mesurées sur les OCR de Gallica et de Tesseract. En bleu, les erreurs qui ne portent que sur un diacritique.}
+  \label{fig:profil}
+\end{figure}
+
+\paragraph{Vérification.}
+Le CER obtenu, mesuré sur les 420\,047 lettres du test, est conforme au CER visé : 0,99 ; 2,48 ; 4,92 et 9,90~\% pour la méthode A, 1,00 ; 2,48 ; 4,94 et 9,90~\% pour la méthode C. À 5~\% de CER, environ 15,5~\% des mots sont touchés.
+
+\subsection{Approche d'apprentissage automatique}
+
+\paragraph{Modèle cible : le réseau de neurones Pie.}
+Nous utilisons PaPie 0.6.1, la version de Pie employée par \citet{camps2021}, avec les configurations du dépôt OF3C. Chaque mot est représenté à partir de ses caractères par un réseau récurrent, puis replacé dans son contexte par un encodeur récurrent bidirectionnel. Pour le lemme, un décodeur à attention \emph{génère} le lemme caractère par caractère (cellules LSTM, plongements de caractères de dimension 300, taille cachée 150) ; pour le POS, un décodeur linéaire \emph{choisit} une étiquette du jeu Cattex (cellules GRU). Deux tâches auxiliaires, la prédiction du mot précédent et du mot suivant, aident le modèle à exploiter le contexte. L'apprentissage est supervisé : le modèle compare ses prédictions aux annotations et ajuste ses paramètres avec l'optimiseur Ranger ; 10~\% des phrases sont mises en majuscules. Après chaque époque, il est évalué sur le corpus de développement, et l'entraînement s'arrête quand le score ne progresse plus pendant cinq époques (figure~\ref{fig:apprentissage}). Les modèles ont été entraînés sur un GPU NVIDIA T4 (Kaggle) : 5\,h\,57 pour le lemme et 1\,h\,57 pour le POS. \afaire{nombre exact d'époques, d'après les journaux de Kaggle}
+
+\begin{figure}[t]
+  \centering
+  % \includegraphics[width=0.72\linewidth]{courbe-apprentissage.pdf}
+  \afaire{figure : courbe d'apprentissage}
+  \caption{Exactitude sur le corpus de développement au fil des époques d'entraînement.}
+  \label{fig:apprentissage}
+\end{figure}
+
+\paragraph{Méthodes traditionnelles de comparaison.}
+Pour le POS, nous entraînons un CRF (\texttt{sklearn-crfsuite}) sur le même corpus d'entraînement, avec des caractéristiques choisies à la main : forme en minuscules, préfixes et suffixes d'une à trois lettres, présence d'une majuscule et formes des mots voisins. Pour le lemme, nous construisons un dictionnaire qui associe à chaque forme de l'entraînement son lemme le plus fréquent ; une forme inconnue est recopiée telle quelle. Ces deux méthodes sont évaluées sur les mêmes fichiers de test que Pie.
+
+% ================= 4. Résultats =================
+\section{Résultats}
+
+\subsection{Évaluation des modèles}
+
+\paragraph{Reproduction et comparaison sur texte propre.}
+Notre modèle reproduit fidèlement les résultats de \citet{camps2021} (figure~\ref{fig:comparaison}) : l'écart sur l'ensemble des mots est de 0,12 point pour le lemme comme pour le POS. Notre étiqueteur est même meilleur sur les mots inconnus (88,35~\% contre 84,56~\%), sans doute grâce à la configuration plus récente du dépôt. \afaire{comparaison avec le CRF et le dictionnaire, d'après la figure~\ref{fig:comparaison}}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{comparaison-modeles.pdf}
+  \caption{Exactitude sur le corpus de test propre (121\,214 tokens). En gris, les scores publiés par \citet{camps2021}, obtenus sur une autre répartition ; en couleur, notre modèle Pie ; en gris foncé, les méthodes traditionnelles.}
+  \label{fig:comparaison}
+\end{figure}
+
+\paragraph{Robustesse aux erreurs d'OCR.}
+L'exactitude baisse régulièrement avec le CER pour les deux tâches (figure~\ref{fig:exactitude}). Pour le lemme, l'écart entre les deux méthodes grandit avec le niveau d'erreur : à 10~\% de CER, le modèle perd 17,7 points avec le bruit uniforme, contre 12,0 avec les erreurs mesurées. Pour le POS, l'écart reste faible à tous les niveaux : 12,3 points perdus contre 11,2. La différence se joue sur les mots inconnus, dont le nombre passe à environ 30\,000 à 10~\% de CER : sur ces mots, le lemmatiseur garde 60,5~\% d'exactitude avec les erreurs mesurées, contre 40,3~\% avec le bruit uniforme. Au CER réellement mesuré sur nos deux OCR (0,15 à 0,68~\%, bande grise de la figure~\ref{fig:exactitude}), la perte reste inférieure à un point. À titre indicatif, sur 121\,214 tokens, l'intervalle de confiance à 95~\% d'une exactitude est d'environ $\pm$0,1 point vers 97~\% et $\pm$0,2 point vers 85~\% (approximation binomiale) : les écarts observés pour le lemme dépassent nettement cette marge dès 1~\% de CER. \afaire{robustesse du CRF et du dictionnaire}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{exactitude-cer.pdf}
+  \caption{Exactitude des modèles Pie selon le CER, avec le bruit uniforme (A, orange) et les erreurs mesurées (C, bleu). La zone bleu clair représente l'écart entre les deux méthodes ; la bande grise, le CER mesuré sur nos deux OCR.}
+  \label{fig:exactitude}
+\end{figure}
+
+
+\paragraph{Analyse des erreurs.}
+À 10~\% de CER avec les erreurs mesurées, les mots les plus souvent abîmés sont des mots grammaticaux courts : \emph{il} (1\,419 occurrences abîmées), \emph{li}, \emph{si}, \emph{la}, \emph{qui}, \emph{et}, \emph{le}. Ils contiennent les lettres les plus sujettes aux erreurs mesurées, en particulier le \emph{i}. Les deux modèles y réagissent de façon opposée (figure~\ref{fig:mots}). Quand seul un diacritique est ajouté, le lemmatiseur retrouve souvent le mot (\emph{qui} : 88~\%, \emph{il} : 65~\%, \emph{i} : 82~\%), alors que l'étiqueteur échoue presque toujours (16~\%, 15~\% et 2~\%) et se rabat sur des étiquettes par défaut : un pronom personnel abîmé est étiqueté comme adverbe dans 849 cas. Sur les mots plus longs, l'étiqueteur résiste mieux (\emph{fait} : 89~\%). Enfin, quand une lettre disparaît d'un mot court (\emph{le} lu \emph{e}, \emph{la} lu \emph{a}), le mot devient une autre forme attestée et les deux modèles échouent (environ 10~\%). L'accent ajouté sur \emph{a} a aussi un effet propre : le verbe \emph{a} (« il a ») lu \emph{à} est pris pour une préposition dans 21 cas sur 28.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.72\linewidth]{analyse-mots.pdf}
+  \caption{Exactitude du lemme (violet) et du POS (jaune) sur les occurrences abîmées des quinze mots les plus touchés (erreurs mesurées, CER 10~\%).}
+  \label{fig:mots}
+\end{figure}
+
+% ================= 5. Conclusion et perspectives =================
+\section{Conclusion et perspectives}
+Nous avons mesuré l'effet des erreurs d'OCR sur un lemmatiseur et un étiqueteur neuronaux de l'ancien français, réentraînés selon la configuration de \citet{camps2021} et dont nous reproduisons fidèlement les scores. Les deux tâches se dégradent régulièrement avec le taux d'erreur, mais la nature des erreurs compte pour la lemmatisation : des erreurs mesurées sur de vrais OCR, dominées par les diacritiques, coûtent nettement moins de points qu'un bruit uniforme, car le lemmatiseur, qui génère le lemme caractère par caractère, retrouve souvent le mot lorsque sa lettre de base est conservée. Pour l'étiquetage, en revanche, la répartition compte peu, comme l'avaient observé \citet{blouin2022} pour l'anglais : les erreurs réalistes se concentrent sur des mots grammaticaux courts, que l'étiqueteur classe mal dès qu'un caractère inhabituel y apparaît. \afaire{une phrase sur la comparaison avec les méthodes traditionnelles}
+
+Ces résultats ont une conséquence pratique : un bruit uniforme surestime l'effet de l'OCR sur la lemmatisation, et il est préférable d'estimer le CER et le profil d'erreurs d'un corpus avant de choisir un outil. Sur des éditions imprimées propres, dont le CER mesuré reste inférieur à 1~\%, le modèle peut être utilisé tel quel.
+
+Notre étude a plusieurs limites : le profil d'erreurs repose sur 172 erreurs seulement ; il provient d'éditions imprimées modernes et ne couvre ni les manuscrits, traités par reconnaissance d'écriture (HTR), ni les imprimés anciens ; enfin, chaque modèle n'a été entraîné qu'une fois. Plusieurs prolongements sont possibles : entraîner les modèles sur des données abîmées, ce qui réduit fortement l'effet du bruit selon \citet{blouin2022} ; évaluer des sorties HTR de manuscrits ; et normaliser les diacritiques avant l'étiquetage, ce qui pourrait corriger une grande partie des erreurs de l'étiqueteur.
+
+\section*{Disponibilité du code et des données}
+Les scripts de simulation, d'évaluation et de visualisation, ainsi que le fichier de répartition des données, sont disponibles à l'adresse suivante : \afaire{lien GitHub}. Le corpus OF3C est disponible sur le dépôt de l'École des chartes.
+
+% ================= Références (hors limite) =================
+\bibliographystyle{plainnat}
+\bibliography{reference}
+
+\end{document}
