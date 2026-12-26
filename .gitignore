@@ -28,3 +28,4 @@ ocr/*
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+article/
