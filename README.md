@@ -112,13 +112,35 @@ uv pip install pie-extended==0.1.6 sklearn-crfsuite matplotlib
 
 ### 2. Répartition des données
 
-Avec Protogenie 0.0.7, dans un environnement séparé (il fixe une ancienne version de `click`), à partir de la configuration de l'équipe dans `of3c/tooling/` :
+La répartition se fait avec **Protogenie 0.0.7**, dans un environnement à part (Protogenie impose une ancienne version de `click`, incompatible avec Pie) :
 
 ```bash
-protogenie build of3c/tooling/config-lemma-pos.xml -o output-fro-v1 -t .8 -d .1 -e .1
+uv venv --python 3.10 .venv-proto
+uv pip install --python .venv-proto/bin/python protogenie==0.0.7
 ```
 
-Le fichier `fro-v1-data/fro-v1.memory.csv` enregistre le tirage, ce qui permet de retrouver exactement les mêmes ensembles.
+Commandes utilisées, lancées depuis le dossier `of3c/tooling` avec la configuration de nettoyage de l'équipe (`config-lemma-pos.xml`) :
+
+```bash
+cd of3c/tooling
+../../.venv-proto/bin/protogenie build config-lemma-pos.xml --output output-fro-v1 -t .8 -d .1 -e .1 --verbose
+../../.venv-proto/bin/protogenie concat config-lemma-pos.xml output-fro-v1
+cp lemma-pos.memory.csv output-fro-v1/fro-v1.memory.csv
+cd ../..
+```
+
+`-t .8 -d .1 -e .1` : 80 % des phrases pour l'entraînement, 10 % pour le développement, 10 % pour le test. Protogenie enregistre le tirage dans un fichier « mémoire » (`fro-v1.memory.csv`).
+
+Copier ensuite les fichiers là où les scripts les attendent :
+
+```bash
+mkdir -p fro-v1-data
+cp of3c/tooling/output-fro-v1/train.tsv of3c/tooling/output-fro-v1/dev.tsv of3c/tooling/output-fro-v1/test.tsv fro-v1-data/
+```
+
+Résultat attendu : `train.tsv` (979 913 lignes, 943 815 tokens), `dev.tsv` (123 478 lignes, 118 931 tokens), `test.tsv` (125 766 lignes, 121 214 tokens).
+
+**Pour retrouver exactement notre répartition**, il faut utiliser notre fichier `fro-v1-data/fro-v1.memory.csv` avec la commande `rebuild` de Protogenie, au lieu de `build` qui fait un nouveau tirage au hasard (voir `protogenie rebuild --help`).
 
 ### 3. Entraînement de Pie
 
