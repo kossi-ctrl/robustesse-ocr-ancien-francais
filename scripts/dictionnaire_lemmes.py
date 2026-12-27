@@ -11,7 +11,7 @@ Principe :
      sinon on recopie le mot tel quel (en minuscules).
 
 On évalue sur le test propre et sur tous les fichiers abîmés
-(fro-v1-data/bruit/), avec les mêmes catégories que Pie :
+(fro-v1-data/bruit/ et fro-v1-data/bruit-types/), avec les mêmes catégories que Pie :
   - tous les mots ;
   - mots connus   = forme présente dans l'entraînement ;
   - mots inconnus = forme absente de l'entraînement.
@@ -27,7 +27,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ENTRAINEMENT = "fro-v1-data/train.tsv"
-TESTS = ["fro-v1-data/test.tsv"] + sorted(glob.glob("fro-v1-data/bruit/test-*.tsv"))
+TESTS = (["fro-v1-data/test.tsv"]
+         + sorted(glob.glob("fro-v1-data/bruit/test-*.tsv"))          # méthodes A et C
+         + sorted(glob.glob("fro-v1-data/bruit-types/test-*.tsv")))   # un type de bruit à la fois
 SORTIE = Path("resultats/dictionnaire.csv")
 
 

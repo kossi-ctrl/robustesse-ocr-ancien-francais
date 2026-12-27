@@ -21,6 +21,7 @@ Installation (une seule fois) :
 Utilisation (depuis ~/Desktop/projet-tal) :
     python scripts/crf_pos.py
 Résultats : resultats/crf.csv  (et le modèle dans models/crf-pos.crfsuite)
+Si le modèle existe déjà, il est rechargé au lieu d'être réentraîné.
 """
 
 import csv
@@ -31,7 +32,9 @@ from pathlib import Path
 import sklearn_crfsuite
 
 ENTRAINEMENT = "fro-v1-data/train.tsv"
-TESTS = ["fro-v1-data/test.tsv"] + sorted(glob.glob("fro-v1-data/bruit/test-*.tsv"))
+TESTS = (["fro-v1-data/test.tsv"]
+         + sorted(glob.glob("fro-v1-data/bruit/test-*.tsv"))          # méthodes A et C
+         + sorted(glob.glob("fro-v1-data/bruit-types/test-*.tsv")))   # un type de bruit à la fois
 SORTIE = Path("resultats/crf.csv")
 MODELE = Path("models/crf-pos.crfsuite")
 NB_ITERATIONS = 100        # nombre de passages d'optimisation
@@ -108,21 +111,27 @@ vocabulaire = {forme for p in phrases_train for forme, _ in p}   # pour connus /
 X_train, y_train = preparer(phrases_train)
 print(f"  {len(phrases_train)} phrases, {sum(len(p) for p in phrases_train)} tokens")
 
-print(f"Entraînement du CRF ({NB_ITERATIONS} itérations, cela peut prendre 10 à 30 minutes)...")
-debut = time.time()
-MODELE.parent.mkdir(exist_ok=True)
-crf = sklearn_crfsuite.CRF(
-    algorithm="lbfgs",
-    c1=0.1,                    # régularisation L1 : élimine les caractéristiques inutiles
-    c2=0.1,                    # régularisation L2 : évite les poids trop forts
-    max_iterations=NB_ITERATIONS,
-    all_possible_transitions=True,
-    model_filename=str(MODELE),
-    verbose=False,
-)
-crf.fit(X_train, y_train)
-del X_train, y_train            # libère la mémoire
-print(f"  terminé en {round((time.time() - debut) / 60, 1)} minutes")
+if MODELE.exists():
+    # Le modèle a déjà été entraîné : on le recharge au lieu de recommencer (11 minutes)
+    print(f"Modèle déjà entraîné trouvé ({MODELE}) : on le recharge.")
+    del X_train, y_train
+    crf = sklearn_crfsuite.CRF(model_filename=str(MODELE))
+else:
+    print(f"Entraînement du CRF ({NB_ITERATIONS} itérations, cela peut prendre 10 à 30 minutes)...")
+    debut = time.time()
+    MODELE.parent.mkdir(exist_ok=True)
+    crf = sklearn_crfsuite.CRF(
+        algorithm="lbfgs",
+        c1=0.1,                    # régularisation L1 : élimine les caractéristiques inutiles
+        c2=0.1,                    # régularisation L2 : évite les poids trop forts
+        max_iterations=NB_ITERATIONS,
+        all_possible_transitions=True,
+        model_filename=str(MODELE),
+        verbose=False,
+    )
+    crf.fit(X_train, y_train)
+    del X_train, y_train            # libère la mémoire
+    print(f"  terminé en {round((time.time() - debut) / 60, 1)} minutes")
 
 # ---------------------------------------------------------------
 # 2. Évaluation sur chaque fichier de test
