@@ -12,20 +12,29 @@ Les lemmatiseurs neuronaux de l'ancien français atteignent environ 97,5 % d'exa
 
 - **Modèle étudié** : Pie (PaPie 0.6.1), réentraîné avec la configuration de Camps et al. (2021) sur le corpus [OF3C](https://github.com/chartes/of3c), avec une nouvelle répartition 80 / 10 / 10.
 - **Erreurs simulées** à 4 taux d'erreur par caractère (CER de 1 ; 2,5 ; 5 et 10 %), de deux façons :
-  - **méthode A** : bruit uniforme (chaque lettre abîmée au hasard) ;
-  - **méthode C** : erreurs dont la répartition est mesurée sur deux vrais OCR (Gallica et Tesseract) d'éditions d'ancien français.
+  - **six types de bruit**, d'abord séparément puis tous ensemble : remplacement, suppression, ajout, accents, lettres qui se ressemblent (`l`/`i`, `c`/`e`, `m`/`rn`…), majuscules ;
+  - **erreurs mesurées** : leur répartition est relevée sur deux vrais OCR (Gallica et Tesseract) d'éditions d'ancien français.
 - **Méthodes de comparaison** : un dictionnaire (lemme) et un CRF (POS).
 
 ## Principaux résultats
 
-| | Texte propre | CER 10 %, bruit uniforme (A) | CER 10 %, erreurs mesurées (C) |
-|---|---|---|---|
-| Lemme – Pie | 97,54 | 79,82 | 85,52 |
-| Lemme – dictionnaire | 90,00 | 66,02 | 65,95 |
-| POS – Pie | 97,43 | 85,12 | 86,23 |
-| POS – CRF | 96,50 | 84,83 | 85,49 |
+Exactitude (%) à 10 % de CER, sur le corpus de test (121 214 tokens). Sur le texte propre : lemme 97,54 (Pie) et 90,00 (dictionnaire) ; POS 97,43 (Pie) et 96,50 (CRF).
 
-Exactitude en % sur le corpus de test (121 214 tokens). La nature des erreurs compte pour la lemmatisation, beaucoup moins pour l'étiquetage.
+| Bruit à 10 % de CER | Lemme – Pie | Lemme – dictionnaire | POS – Pie | POS – CRF |
+|---|---|---|---|---|
+| Majuscules | 96,93 | 89,76 | 97,20 | 96,10 |
+| Accents | 90,56 | 64,26 | 90,80 | 86,41 |
+| Ajout | 84,33 | 65,00 | 85,26 | 85,83 |
+| Suppression | 79,56 | 68,52 | 86,61 | 84,43 |
+| Lettres qui se ressemblent | 77,06 | 65,73 | 84,38 | 84,18 |
+| Remplacement | 75,84 | 64,92 | 84,00 | 84,13 |
+| Tous les bruits | 83,06 | 69,75 | 87,85 | 87,06 |
+| Erreurs mesurées (vrais OCR) | 85,52 | 65,95 | 86,23 | 85,49 |
+
+En bref :
+- le **type de bruit** compte beaucoup pour le lemme (de 0,6 à 21,7 points perdus), moins pour le POS ;
+- les **erreurs réelles**, surtout des accents, gênent moins le lemmatiseur que les remplacements ou suppressions au hasard ;
+- **Pie** dépasse largement le dictionnaire, surtout face aux accents, mais le **CRF** reste à environ un point de Pie pour le POS.
 
 ## La partie apprentissage automatique
 
@@ -62,7 +71,7 @@ La répartition se fait **par phrase** : aucune phrase n'apparaît dans deux ens
 ### Évaluation
 
 - Mesure : **exactitude** (proportion de tokens correctement annotés), calculée sur tous les mots, les mots **connus** (vus à l'entraînement) et les mots **inconnus**.
-- Les trois modèles sont évalués sur les mêmes fichiers : le test propre et les 8 versions abîmées (2 méthodes × 4 niveaux de CER).
+- Les trois modèles sont évalués sur les mêmes fichiers : le test propre, les 28 versions bruitées par type (7 versions × 4 niveaux de CER) et les 4 versions avec les erreurs mesurées.
 
 ## Contenu du dépôt
 
@@ -81,19 +90,22 @@ Ne sont **pas** inclus : le corpus OF3C (à cloner depuis son dépôt), les fich
 
 | Étape | Script | Rôle |
 |---|---|---|
-| Méthode A | `bruit_uniforme.py` | Ajoute un bruit uniforme au fichier de test |
-| Méthode C | `extraire_texte_ocr.py` | Extrait le texte brut d'un OCR de Gallica |
+| Types de bruit | `bruit_par_type.py` | Crée les versions bruitées, un type de bruit à la fois, puis tous ensemble |
+| | `bruit_uniforme.py` | Premier essai : bruit uniforme (remplacement, suppression, ajout mélangés) |
+| Erreurs mesurées | `extraire_texte_ocr.py` | Extrait le texte brut d'un OCR de Gallica |
 | | `reconstruire_vers.py` | Reconstitue les vers à partir des tokens du corpus |
 | | `aligner_vers.py` | Aligne les vers du corpus avec les lignes de l'OCR |
 | | `compter_erreurs.py` | Compte les erreurs par distance d'édition |
 | | `bruit_ocr_reel.py` | Applique le profil d'erreurs mesuré au fichier de test |
 | Contrôle | `mesurer_cer.py` | Vérifie le CER réellement obtenu |
-| Évaluation | `evaluer_bruit.sh` | Évalue les modèles Pie sur les fichiers abîmés |
+| Évaluation | `evaluer_types.sh` | Évalue Pie sur les versions bruitées par type |
+| | `evaluer_bruit.sh` | Évalue Pie sur les versions avec les erreurs mesurées |
 | | `synthese_resultats.py` | Rassemble les scores dans un tableau |
 | | `analyser_erreurs.py` | Analyse des erreurs mot par mot |
 | Comparaison | `dictionnaire_lemmes.py` | Lemmatiseur par dictionnaire |
 | | `crf_pos.py` | Étiqueteur CRF |
-| Figures | `tracer_figures.py` | Graphiques des résultats |
+| Figures | `tracer_types.py` | Synthèse et graphiques par type de bruit |
+| | `tracer_figures.py` | Autres graphiques (profil d'erreurs, comparaison des modèles) |
 | | `courbe_apprentissage.py` | Courbe d'apprentissage à partir des journaux |
 
 ## Reproduire l'expérience
@@ -156,13 +168,21 @@ Les chemins des fichiers `.json` pointent vers `/kaggle/working/` : adaptez-les 
 ### 4. Erreurs, évaluation et figures
 
 ```bash
-python scripts/bruit_uniforme.py
+# Types de bruit
+python scripts/bruit_par_type.py
+bash scripts/evaluer_types.sh            # environ 1 h 30 sur processeur
+
+# Erreurs mesurées (les tables d'erreurs sont déjà dans ocr/)
 python scripts/bruit_ocr_reel.py
 python scripts/mesurer_cer.py
 bash scripts/evaluer_bruit.sh
-python scripts/synthese_resultats.py
+
+# Méthodes traditionnelles
 python scripts/dictionnaire_lemmes.py
-python scripts/crf_pos.py
+python scripts/crf_pos.py                # environ 11 min la première fois
+
+# Synthèse et figures
+python scripts/tracer_types.py
 python scripts/tracer_figures.py
 python scripts/courbe_apprentissage.py
 ```
