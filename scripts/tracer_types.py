@@ -1,12 +1,12 @@
 """
 tracer_types.py
 Rassemble les résultats de l'expérience « un type de bruit à la fois »
-et trace deux figures : une pour la lemmatisation, une pour l'étiquetage (POS).
+et trace deux figures, avec la lemmatisation et l'étiquetage (POS).
 
-Chaque figure a deux panneaux :
-  - à gauche : l'exactitude de Pie selon le CER, une courbe par type de bruit,
-    plus « tous les bruits » et les erreurs mesurées sur de vrais OCR (méthode C) ;
-  - à droite : à 10 % de CER, Pie comparé à la méthode traditionnelle
+Deux figures, chacune avec la lemmatisation à gauche et l'étiquetage à droite :
+  - types-courbes : l'exactitude de Pie selon le CER, une courbe par type de bruit,
+    plus « tous les bruits » et les erreurs mesurées sur de vrais OCR ;
+  - types-10 : à 10 % de CER, Pie comparé à la méthode traditionnelle
     (dictionnaire pour le lemme, CRF pour le POS), pour chaque type de bruit.
 
 Fichiers lus :
@@ -18,7 +18,7 @@ Utilisation (depuis le dossier du projet) :
     python scripts/tracer_types.py
 Résultats :
     resultats/types/synthese-types.csv
-    figures/types-lemme.pdf (+ .png) et figures/types-pos.pdf (+ .png)
+    figures/types-courbes.pdf (+ .png) et figures/types-10.pdf (+ .png)
 """
 
 import csv
@@ -47,8 +47,8 @@ SERIES = [
     ("tous",         "Tous les bruits",              "#191919", "o", "--"),
 ]
 TACHES = [
-    ("lemma", "Lemmatisation", "Dictionnaire", "dictionnaire.csv", "types-lemme"),
-    ("pos", "Étiquetage (POS)", "CRF", "crf.csv", "types-pos"),
+    ("lemma", "Lemmatisation", "Dictionnaire", "dictionnaire.csv"),
+    ("pos", "Étiquetage (POS)", "CRF", "crf.csv"),
 ]
 
 GRIS_CLAIR = "#e6e6e6"
@@ -93,7 +93,7 @@ def lire_csv_trad(nom_fichier):
 # ---------------------------------------------------------------
 resultats = {}          # (tache, methode, cle) -> [valeurs aux CER 0, 1, 2.5, 5, 10]
 lignes_csv = []
-for tache, _, nom_trad, fichier_trad, _ in TACHES:
+for tache, _, nom_trad, fichier_trad in TACHES:
     trad = lire_csv_trad(fichier_trad)
     for cle, nom, *_ in SERIES:
         pie = [PROPRE[tache]] + [lire_pie(chemin_pie(tache, cle, n)) for n, _ in NIVEAUX]
@@ -120,56 +120,62 @@ for tache, nom_tache, nom_trad, *_ in TACHES:
 
 # ---------------------------------------------------------------
 # 2. Figures
+#   figures/types-courbes.pdf : Pie selon le CER, lemme à gauche, POS à droite
+#   figures/types-10.pdf      : à 10 % de CER, Pie et la méthode traditionnelle
 # ---------------------------------------------------------------
 CER = [0] + [c for _, c in NIVEAUX]
 Path("figures").mkdir(exist_ok=True)
 
-for tache, nom_tache, nom_trad, _, nom_figure in TACHES:
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 4.8),
-                                   gridspec_kw={"width_ratios": [1.15, 1]})
 
-    # --- Panneau de gauche : Pie selon le CER, une courbe par type ---
+def enregistrer(fig, nom):
+    for ext in ("pdf", "png"):
+        fig.savefig(f"figures/{nom}.{ext}", bbox_inches="tight", dpi=200)
+    plt.close(fig)
+    print(f"  -> figures/{nom}.pdf (+ .png)")
+
+
+# --- Figure 1 : les courbes ---
+fig, axes = plt.subplots(1, 2, figsize=(11, 4.2), sharey=True)
+for ax, (tache, nom_tache, *_) in zip(axes, TACHES):
     for cle, nom, couleur, marqueur, trait in SERIES:
-        valeurs = resultats[(tache, "pie", cle)]
         epais = 2.6 if cle in ("reel", "tous") else 1.8
-        ax1.plot(CER, valeurs, color=couleur, marker=marqueur, markersize=6,
-                 linewidth=epais, linestyle=trait, label=nom)
-    ax1.set_title(f"{nom_tache} : Pie selon le type de bruit", loc="left")
-    ax1.set_xlabel("Taux d'erreur par caractère, CER (%)")
-    ax1.set_ylabel("Exactitude (%)")
-    ax1.set_xticks(CER)
-    ax1.xaxis.set_major_formatter(FuncFormatter(virgule))
-    ax1.yaxis.set_major_formatter(FuncFormatter(virgule))
-    ax1.yaxis.grid(True, color=GRIS_CLAIR)
-    ax1.set_axisbelow(True)
+        ax.plot(CER, resultats[(tache, "pie", cle)], color=couleur, marker=marqueur,
+                markersize=6, linewidth=epais, linestyle=trait, label=nom)
+    ax.set_title(nom_tache, loc="left")
+    ax.set_xlabel("Taux d'erreur par caractère, CER (%)")
+    ax.set_xticks(CER)
+    ax.xaxis.set_major_formatter(FuncFormatter(virgule))
+    ax.yaxis.set_major_formatter(FuncFormatter(virgule))
+    ax.yaxis.grid(True, color=GRIS_CLAIR)
+    ax.set_axisbelow(True)
+axes[0].set_ylabel("Exactitude de Pie (%)")
+fig.legend(*axes[0].get_legend_handles_labels(), loc="lower center", ncol=4,
+           fontsize=9.5, bbox_to_anchor=(0.5, -0.1))
+fig.tight_layout(rect=(0, 0.06, 1, 1))
+enregistrer(fig, "types-courbes")
 
-    # --- Panneau de droite : à 10 %, Pie contre la méthode traditionnelle ---
-    noms = [nom for _, nom, *_ in SERIES][::-1]
+# --- Figure 2 : à 10 %, Pie (couleur) et méthode traditionnelle (gris) ---
+fig, axes = plt.subplots(1, 2, figsize=(11, 4.0), sharey=True)
+noms = [nom for _, nom, *_ in SERIES][::-1]
+couleurs = [coul for _, _, coul, *_ in SERIES][::-1]
+y = list(range(len(noms)))
+h = 0.38
+for ax, (tache, nom_tache, nom_trad, *_) in zip(axes, TACHES):
     pie10 = [resultats[(tache, "pie", c)][-1] for c, *_ in SERIES][::-1]
     trad10 = [resultats[(tache, "trad", c)][-1] for c, *_ in SERIES][::-1]
-    couleurs = [coul for _, _, coul, *_ in SERIES][::-1]
-    y = range(len(noms))
-    h = 0.38
-    b1 = ax2.barh([i + h / 2 for i in y], pie10, height=h, color=couleurs, label="Pie")
-    b2 = ax2.barh([i - h / 2 for i in y], trad10, height=h, color="#9e9e9e", label=nom_trad)
+    b1 = ax.barh([i + h / 2 for i in y], pie10, height=h, color=couleurs)
+    b2 = ax.barh([i - h / 2 for i in y], trad10, height=h, color="#9e9e9e")
     for barres in (b1, b2):
         for b in barres:
-            ax2.text(b.get_width() + 0.6, b.get_y() + b.get_height() / 2,
-                     virgule(round(b.get_width(), 1)), va="center", fontsize=8, color=TEXTE)
-    ax2.set_yticks(list(y))
-    ax2.set_yticklabels(noms, color=TEXTE)
-    ax2.tick_params(axis="y", length=0)
-    xmin = 5 * int(min(trad10 + pie10) // 5) - 5
-    ax2.set_xlim(max(0, xmin), 102)
-    ax2.set_xlabel("Exactitude à 10 % de CER (%)")
-    ax2.set_title(f"À 10 % : Pie (couleur) et {nom_trad} (gris)", loc="left")
-    ax2.xaxis.grid(True, color=GRIS_CLAIR)
-    ax2.set_axisbelow(True)
-
-    fig.legend(*ax1.get_legend_handles_labels(), loc="lower center", ncol=4,
-               fontsize=9.5, bbox_to_anchor=(0.5, -0.08))
-    fig.tight_layout(rect=(0, 0.06, 1, 1))
-    for ext in ("pdf", "png"):
-        fig.savefig(f"figures/{nom_figure}.{ext}", bbox_inches="tight", dpi=200)
-    plt.close(fig)
-    print(f"  -> figures/{nom_figure}.pdf (+ .png)")
+            ax.text(b.get_width() + 0.5, b.get_y() + b.get_height() / 2,
+                    virgule(round(b.get_width(), 1)), va="center", fontsize=8, color=TEXTE)
+    ax.set_title(f"{nom_tache.split(' (')[0]} : Pie et {nom_trad.lower()} (gris)", loc="left", fontsize=11)
+    ax.set_xlim(60, 102)
+    ax.set_xlabel("Exactitude à 10 % de CER (%)")
+    ax.xaxis.grid(True, color=GRIS_CLAIR)
+    ax.set_axisbelow(True)
+    ax.tick_params(axis="y", length=0)
+axes[0].set_yticks(y)
+axes[0].set_yticklabels(noms, color=TEXTE)
+fig.tight_layout()
+enregistrer(fig, "types-10")
